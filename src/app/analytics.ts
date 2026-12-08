@@ -7,6 +7,12 @@ export type ContentGroup = '포트폴리오' | '프로젝트' | '연구' | 'Open
 
 const HOST = 'gyutae-kim.github.io';
 const CONSENT_KEY = 'opencad.analytics-consent.v1';
+/**
+ * OpenCAD 앱 시작 화면 광고(opencad-site-kit/ads)와 함께 쓰는 열쇠. 포트폴리오에는 광고가 없다.
+ * 이 탭이 포트폴리오의 OpenCAD 밖 쪽(홈·프로젝트·연구·노트·연락)을 보았다 — 그 세션 동안 앱에도 광고가 없다.
+ * 앱 광고는 이 동의 선택을 함께 따른다: 수집 안 함이면 끔(그때 광고 사이트 쿠키도 지운다)
+ */
+const ADS_QUIET_KEY = 'opencad.ads-quiet.v1';
 const PATHS: Record<AnalyticsTool, string> = { portfolio: '/', dwgdxf: '/opencad-dwgdxf/', nc: '/opencad-nc/', step: '/opencad-step/', skp: '/opencad-skp/' };
 const TITLES: Record<AnalyticsTool, string> = { portfolio: '포트폴리오 | 홈', dwgdxf: 'OpenCAD | DWG/DXF 캐드', nc: 'OpenCAD | NC 뷰어', step: 'OpenCAD | STEP 뷰어', skp: 'OpenCAD | SKP 뷰어' };
 const FORMATS = new Set(['skp', 'step', 'stp', 'p21', 'stpz', 'stpx', 'zip', 'gz', 'dxf', 'dwg', 'nc', 'gcode', 'ngc', 'h', 'mpr']);
@@ -165,7 +171,8 @@ function choose(value: Consent, persist = true): void {
   if (value !== 'granted') {
     for (const cookie of document.cookie.split(';')) {
       const key = cookie.trim().split('=')[0]!;
-      if (/^_ga(?:_|$)/.test(key)) {
+      // 수집 안 함이면 앱에서 받은 광고의 사이트 쿠키도 지운다(거절은 _ga만 — 앱 광고는 거절에도 보인다)
+      if (/^_ga(?:_|$)/.test(key) || (value === 'denied' && /^(?:__gads|__gpi|__eoi)$/.test(key))) {
         document.cookie = `${key}=; Max-Age=0; path=/; domain=${HOST}`;
         document.cookie = `${key}=; Max-Age=0; path=/`;
       }
@@ -249,9 +256,15 @@ function initialize(id: string, tool: AnalyticsTool): void {
 }
 
 /** Call after SEO updates on an Angular navigation; never pass document-specific titles. */
+/** OpenCAD 소개·가이드(/opencad…)가 아닌 포트폴리오 쪽: 이 탭에서 여는 OpenCAD 앱에도 광고를 보이지 않는다 */
+export function quietForAds(path: string): boolean {
+  return !/^\/(?:(?:en|ja|zh-CN|de)\/)?opencad(?:[/-]|$)/.test(path);
+}
+
 export function trackPage(path: string, title: string, group: ContentGroup = '포트폴리오'): void {
   if (!active || active.tool !== 'portfolio') return;
   const nextPath = path.startsWith('/') ? path.split(/[?#]/)[0]! : '/404';
+  if (quietForAds(nextPath)) { try { sessionStorage.setItem(ADS_QUIET_KEY, '1'); } catch { /* 저장소를 못 쓰면 앞 페이지 주소로만 거른다 */ } }
   if (pageReady && pagePath !== nextPath) pageReferrer = `https://${HOST}${pagePath}`;
   pagePath = nextPath;
   pageTitle = title;

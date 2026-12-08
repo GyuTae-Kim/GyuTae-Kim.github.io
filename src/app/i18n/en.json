@@ -1513,6 +1513,7 @@
   "회전·확대, 표준 뷰, 단면, 원호 중심, 중간점, 교차점, 수직점에 붙는 두 점 측정, Shift 방향 잠금(원호와 스플라인은 접선 방향), PNG 저장": "Rotate and zoom, standard views, sections, two-point measurement with snaps to arc centers, midpoints, intersections and perpendicular points, Shift to lock direction (tangent direction on arcs and splines), PNG export",
   "회전축 하우징": "Rotary axis housing",
   "방문 통계 설정": "Analytics settings",
+  "개인정보 처리 안내": "Privacy notice",
   "허용": "Allow",
   "거절 (기본 방문만)": "Decline (basic visits only)",
   "수집 안 함": "Disable collection",
