@@ -94,13 +94,14 @@ export const SITE_ARTICLES: SiteArticle[] = [
   },
   {
     path: '/opencad/guides/open-skp', category: 'OpenCAD 사용 안내',
-    title: '무료 온라인 스케치업 뷰어로 SKP 파일 열기',
-    description: 'SketchUp 설치 없이 SKP 파일을 여는 무료 온라인 뷰어입니다. 데스크톱 뷰어 다운로드가 중단된 뒤 쓸 수 있는 방법, 지원 버전, 태그와 장면을 보고 치수를 재는 법을 설명합니다.',
-    lead: 'SKP 파일은 저장한 SketchUp 버전과 모델 구성에 따라 표시 결과가 달라질 수 있습니다. 예제 집 모형으로 조작을 익힌 뒤, 내 파일의 저장 버전과 태그, 구성을 확인하세요.',
+    title: '스케치업 설치 없이 SKP 파일 열기',
+    description: '스케치업 설치 없이 받은 SKP 파일을 브라우저에서 여는 방법입니다. 예제 집에서 장면과 단면을 바꿔 보고, 내 파일의 저장 버전·단위·치수를 확인하세요.',
+    lead: '메일이나 메신저로 받은 .skp 파일에서 모형과 치수만 확인해야 할 때가 있습니다. OpenCAD에서 파일을 열거나, 예제 집의 식탁 장면과 단면부터 확인해 보세요.',
     image: 'assets/og/opencad.jpg', imageAlt: 'OpenCAD SketchUp SKP 뷰어의 파일 열기와 지원 버전 안내.',
     viewer: { url: 'https://gyutae-kim.github.io/opencad-skp/', label: '무료 SKP 뷰어 열기', sampleUrl: 'https://gyutae-kim.github.io/opencad-skp/?sample' },
     figure: { src: 'assets/opencad/viewer-skp-1440.webp', srcset: 'assets/opencad/viewer-skp-720.webp 720w, assets/opencad/viewer-skp-1440.webp 1440w', alt: 'OpenCAD SketchUp 뷰어에서 빨간 지붕의 예제 집과 나무, 태그·재질 목록을 확인하는 화면.', caption: '브라우저에서 만든 예제 집 모형을 연 화면입니다.', width: 1440, height: 900 },
     sections: [
+      { id: 'open', title: '예제와 내 모델을 여는 순서', paragraphs: ['「예제로 먼저 보기」를 누르면 예제 집 모형이 열립니다. 장면 탭에서 식탁과 단면을 차례로 열어 보세요. 정보 패널에서는 저장 버전과 단위를 확인할 수 있습니다.'], steps: ['「열기」에서 .skp 파일을 선택하거나 창 안에 끌어다 놓습니다.', '모델이 열리면 「전체 보기」 또는 F로 화면에 맞춥니다.', '태그·재질 패널에서 표시 상태를, 구성 패널에서 그룹·컴포넌트 관계를 확인합니다.', '정보 패널에서 저장 버전, 단위, 해석 경고와 일부만 읽혔다는 안내가 있는지 확인합니다.'] },
       {
         id: 'viewer-options', title: 'SketchUp Viewer 다운로드가 중단된 뒤 쓸 방법',
         paragraphs: [
@@ -112,8 +113,7 @@ export const SITE_ARTICLES: SiteArticle[] = [
           '가구 모델 편집: SketchUp 같은 모델링 도구가 필요합니다. OpenCAD SKP 뷰어는 보기 전용입니다.',
         ],
       },
-      { id: 'version', title: 'SketchUp 저장 버전 확인', paragraphs: ['현재 OpenCAD SKP 뷰어는 SketchUp 6, 7, 8과 2013~2026에서 저장한 .skp 파일을 엽니다. SketchUp 3~5에서 저장한 아주 오래된 파일은 읽지 못하고, 열면 저장 버전을 알려 줍니다. 확장자만 .skp로 바꾼다고 지원되는 파일이 되지는 않습니다.', 'OpenCAD는 SketchUp 공식 제품이 아닙니다. 지원하지 않는 버전이라면 파일을 보낸 사람에게 SketchUp 6 이상에서 다시 저장해 달라고 요청하세요.'] },
-      { id: 'open', title: '예제와 내 모델을 여는 순서', paragraphs: ['「예제로 먼저 보기」에서는 이 브라우저에서 만든 집 모형이 열립니다. 여기서 태그·재질·구성 패널과 전체 보기를 먼저 익힙니다.'], steps: ['「열기」에서 .skp 파일을 선택하거나 창 안에 끌어다 놓습니다.', '모델이 열리면 「전체 보기」 또는 F로 화면에 맞춥니다.', '태그·재질 패널에서 표시 상태를, 구성 패널에서 그룹·컴포넌트 관계를 확인합니다.', '정보 패널에서 저장 버전, 단위, 해석 경고와 일부만 읽혔다는 안내가 있는지 확인합니다.'] },
+      { id: 'version', title: 'SketchUp 저장 버전 확인', paragraphs: ['OpenCAD는 SketchUp 3~8과 2013~2027에서 저장한 .skp 파일을 엽니다. 2027 형식은 공개 프로젝트에서 표본으로 확인했습니다. 확장자를 .skp로 바꿔도 파일 형식은 그대로입니다.', 'SketchUp 1·2에서 저장한 파일은 지원하지 않습니다. 해당 버전이라면 보낸 사람에게 SketchUp 3 이상에서 저장한 사본을 요청하세요.'] },
       { id: 'objects', title: '일부 객체나 재질이 안 보일 때', paragraphs: ['태그와 구성 항목이 꺼져 있는지 먼저 확인하세요. 「숨긴 형상 보기」 설정과 단면 설정도 살펴보고, 선택한 그룹을 확대해 전체 모델과 비교합니다.', '재질은 파일에 든 텍스처 이미지를 읽어 표시하지만, 일부 재질과 객체는 원본과 다르게 보일 수 있으니 원본 프로그램의 같은 장면과 비교해 보세요. 장면 탭을 누르면 그 장면에 저장된 카메라, 숨긴 태그, 단면과 스타일로 바뀝니다.'] },
       { id: 'partial', title: '일부만 읽혔다는 경고가 나온다면', paragraphs: ['끝이 잘렸거나 내부 데이터 길이가 깨진 파일은 읽을 수 있는 부분만 표시합니다. 큰 모델도 처리 한도에 도달하면 안내가 나옵니다. 형상이 보여도 모델 전체를 읽었다는 뜻은 아닙니다.', '새 파일을 열지 못하면 이전 모델이 남아 있을 수 있으니 화면의 문서 이름과 경고를 확인합니다. 원본이 SketchUp에서 제대로 열리는지 파일을 보낸 사람에게 확인하고, 오류를 알릴 때는 저장 버전과 브라우저, 경고 문구, 공유할 수 있는 작은 예제를 보내 주세요.', '모델은 이 기기의 브라우저에서 처리합니다. 공개 이슈에 고객 모델이나 기밀 파일을 첨부하지 마세요.'] },
     ],

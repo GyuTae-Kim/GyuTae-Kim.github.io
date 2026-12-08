@@ -35,7 +35,7 @@ export const OPENCAD_GUIDE_DETAILS: Record<string, GuideDetails> = {
   },
   'open-skp': {
     projectPath: '/opencad/projects/skp-viewer',
-    support: [{ label: 'SKP', text: 'SketchUp 6 / 7 / 8 / 2013~2026' }, { label: '지원하지 않는 형식', text: 'SketchUp 3~5' }],
+    support: [{ label: 'SKP', text: 'SketchUp 3~8 / 2013~2027' }, { label: '지원하지 않는 형식', text: 'SketchUp 1·2' }],
     example: [{ label: '단위', text: 'mm' }, { label: '예제 집', text: '6000 × 4000 mm' }, { label: '장면', text: '앞마당 · 식탁 · 단면 · 위에서' }],
     checks: [{ label: '예제 확인 순서', text: '예제로 먼저 보기 → 장면 선택 → 태그 표시 → 전체 보기 순서로 따라 해 봅니다.' }, { label: '누락 객체', text: '태그, 숨긴 객체, 장면의 표시 상태와 단면을 확인합니다. 파일을 다시 열기 전에 표시 설정부터 되돌려 보세요.' }],
     figures: [
