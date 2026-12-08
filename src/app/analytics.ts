@@ -1,5 +1,5 @@
 /** First-party GA4 adapter. Never pass file names, model data, URLs or exception text to events. */
-export type AnalyticsTool = 'portfolio' | 'dwgdxf' | 'nc' | 'step' | 'skp';
+export type AnalyticsTool = 'portfolio' | 'dwgdxf' | 'nc' | 'step' | 'skp' | 'ifc';
 export type InputKind = 'local' | 'sample' | 'url';
 export type OpenError = 'size_limit' | 'read_error' | 'fetch_error' | 'unsupported' | 'empty' | 'parse_error';
 export type ExportFormat = 'png' | 'jpg' | 'bmp' | 'pdf' | 'svg' | 'dxf' | 'dwg';
@@ -13,8 +13,8 @@ const CONSENT_KEY = 'opencad.analytics-consent.v1';
  * 앱 광고는 이 동의 선택을 함께 따른다: 수집 안 함이면 끔(그때 광고 사이트 쿠키도 지운다)
  */
 const ADS_QUIET_KEY = 'opencad.ads-quiet.v1';
-const PATHS: Record<AnalyticsTool, string> = { portfolio: '/', dwgdxf: '/opencad-dwgdxf/', nc: '/opencad-nc/', step: '/opencad-step/', skp: '/opencad-skp/' };
-const TITLES: Record<AnalyticsTool, string> = { portfolio: '포트폴리오 | 홈', dwgdxf: 'OpenCAD | DWG/DXF 캐드', nc: 'OpenCAD | NC 뷰어', step: 'OpenCAD | STEP 뷰어', skp: 'OpenCAD | SKP 뷰어' };
+const PATHS: Record<AnalyticsTool, string> = { portfolio: '/', dwgdxf: '/opencad-dwgdxf/', nc: '/opencad-nc/', step: '/opencad-step/', skp: '/opencad-skp/', ifc: '/opencad-ifc/' };
+const TITLES: Record<AnalyticsTool, string> = { portfolio: '포트폴리오 | 홈', dwgdxf: 'OpenCAD | DWG/DXF 캐드', nc: 'OpenCAD | NC 뷰어', step: 'OpenCAD | STEP 뷰어', skp: 'OpenCAD | SKP 뷰어', ifc: 'OpenCAD | IFC 뷰어' };
 const FORMATS = new Set(['skp', 'step', 'stp', 'p21', 'stpz', 'stpx', 'zip', 'gz', 'dxf', 'dwg', 'nc', 'gcode', 'ngc', 'h', 'mpr']);
 type AnalyticsWindow = Window & { dataLayer?: unknown[]; gtag?: (...args: unknown[]) => void };
 let localize = (value: string): string => value;
@@ -247,7 +247,7 @@ function initialize(id: string, tool: AnalyticsTool): void {
       const url = new URL(link.href);
       const navigation = navigationEvent(link.href, link.dataset['analyticsEntry']) ?? contactEvent(link.href);
       if (navigation) send(navigation.name, navigation.params);
-      else if (url.hostname === 'github.com' && /^\/GyuTae-Kim\/(?:opencad-(?:dwgdxf|nc|step|skp|viewer3d)|GyuTae-Kim.github.io)\/?$/i.test(url.pathname)) {
+      else if (url.hostname === 'github.com' && /^\/GyuTae-Kim\/(?:opencad-(?:dwgdxf|nc|step|skp|ifc|viewer3d)|GyuTae-Kim.github.io)\/?$/i.test(url.pathname)) {
         const repo = url.pathname.split('/')[2]!.toLowerCase();
         send('source_open', { target_tool: repo.startsWith('opencad-') ? repo.slice(8) : 'portfolio' });
       }

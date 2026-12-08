@@ -267,13 +267,18 @@ for (const page of SEARCH_PAGES) {
     }
     if (originalPath(page.path) === '/opencad') {
       const choices = [...root.querySelectorAll('.file-choice-table tbody tr')];
-      assert.equal(choices.length, 4, `${file}: choose a viewer without loading JavaScript`);
+      const publishedApps = OPENCAD_TOOLS.filter(tool => tool.url);
+      assert.equal(choices.length, publishedApps.length, `${file}: choose a viewer without loading JavaScript`);
       const shortcuts = [...root.querySelectorAll('.page-intro .tool-shortcuts a')];
-      assert.deepEqual(shortcuts.map(link => link.href), choices.map(row => row.querySelector('th a').href), `${file}: first-screen shortcuts expose all four localized apps without JavaScript`);
+      assert.deepEqual(shortcuts.map(link => link.href), choices.map(row => row.querySelector('th a').href), `${file}: first-screen shortcuts expose every localized app without JavaScript`);
+      assert.deepEqual(new Set(shortcuts.map(link => link.href)), new Set(publishedApps.map(tool => localizedHref(tool.url, page.language))), `${file}: one shortcut per published app`);
       assert.equal(root.querySelector('.shortcut-guide a')?.href, SITE_URL + page.path + '#file-choice-title', `${file}: support shortcut retains the current language and collection`);
       for (const row of choices) {
         assert.ok(hostedApps.has(row.querySelector('th a').href), `${file}: selector opens a published localized app`);
-        assert.ok(row.querySelector('td a').href.startsWith(SITE_URL + languagePath('/opencad/guides/', page.language)), `${file}: selector links to a localized guide`);
+        // A viewer without its own guide (IFC) links its localized introduction page instead.
+        const help = row.querySelector('td a').href;
+        const ownProject = publishedApps.find(tool => localizedHref(tool.url, page.language) === row.querySelector('th a').href)?.path;
+        assert.ok(help.startsWith(SITE_URL + languagePath('/opencad/guides/', page.language)) || (ownProject && help === SITE_URL + languagePath(ownProject, page.language)), `${file}: selector links to a localized guide or its own introduction`);
       }
     }
     for (const anchor of root.querySelectorAll('a[href]')) {

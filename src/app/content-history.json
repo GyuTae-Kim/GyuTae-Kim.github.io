@@ -1,7 +1,7 @@
 {
   "/": {
-    "lastmod": "2026-12-08T13:29:54Z",
-    "fingerprint": "79c31a6e60eb928152f2d6d3d3c890220f41ed9d87d6c9f4b645688c112ec18e"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "3e3d9d35d6683f0017f0545735d82420cd3dead08b176b0ee2baa2f600842865"
   },
   "/portfolio": {
     "lastmod": "2026-11-20T02:57:04Z",
@@ -52,8 +52,8 @@
     "fingerprint": "2ac8b4f9ad504a5587b788ec8b70c82daef62ddc29aeed2e223312156ace198d"
   },
   "/opencad": {
-    "lastmod": "2026-12-08T13:29:54Z",
-    "fingerprint": "d9d542b33a53ed8f091a083de32566557ba1ea19f2a76382020f3e8d376c1210"
+    "lastmod": "2026-12-08T18:08:17Z",
+    "fingerprint": "36a8915db1973482e20e08143bf5bda0bf507cc8fdf1ef129fc369cd6deabcae"
   },
   "/notes": {
     "lastmod": "2026-11-20T02:57:04Z",
@@ -92,36 +92,40 @@
     "fingerprint": "cc480c46caa7477ff31a3ded54ca8cfbad5c06569e583ad57484de5ceeb617ab"
   },
   "/opencad/projects/dwg-dxf": {
-    "lastmod": "2026-11-19T11:25:24Z",
-    "fingerprint": "f5deae4e181cc9eaf365d793e233687746fb77bdb757588c652263f8b3447e49"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "72b14e0aaab780411e27f7d3dbc8412b898f9cde7560ce8b03e46f0b4b7d3e52"
   },
   "/opencad/projects/step-viewer": {
-    "lastmod": "2026-11-20T03:07:27Z",
-    "fingerprint": "23fc31d85161065d97749ef7eb1257056d6784ab18e93bebc244c30ee34dcc1b"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "8b2ed8bb07d3c653b46da10352f66381305a291825766554677ad6936c8069d9"
   },
   "/opencad/projects/skp-viewer": {
-    "lastmod": "2026-12-08T13:29:54Z",
-    "fingerprint": "968cd6132f6184779d5a4e0e6807b66c1e0e0fff7d9f992004469f0034b06983"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "be852ecaf523e0457b95ca3c33b943b39e7069265101f132a9e172faabaf52de"
   },
   "/opencad/projects/nc-viewer": {
-    "lastmod": "2026-11-20T03:07:27Z",
-    "fingerprint": "f0b02bfbd313599154bbc6cc8f45ba681ff512b93ab959665adf546f4af4f320"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "55f6abb118a7533bee2dc51809906f7cc9629e5a75094d8595c3b0d86163d8d9"
+  },
+  "/opencad/projects/ifc-viewer": {
+    "lastmod": "2026-12-08T18:08:17Z",
+    "fingerprint": "9f133bd987791336f2821b31b71b2f44493cd75e477a68426bd7643d6bcb6d1d"
   },
   "/opencad/projects/viewer3d": {
-    "lastmod": "2026-11-20T03:07:27Z",
-    "fingerprint": "f4aaed787a892aec3dcdbf525d9863212312a20a728ce166431d93a225d0abd9"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "a21107e7c348a31ab1edaba22ebfe3718d9a1187948dca71e7a8d5d8b031b520"
   },
   "/sitemap": {
-    "lastmod": "2026-12-08T13:29:54Z",
-    "fingerprint": "132a5fa3b0f16c6a3a577e07128d1832a87df15b2243425de29b8c5c7fd66532"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "99736460959a3beb9a59a58af20e53af64f2279146ffdeec9245246ebd5fa067"
   },
   "/contact": {
     "lastmod": "2026-11-20T02:57:04Z",
     "fingerprint": "afd17e69ec47f3d011ac43953b7214f8e5f77ba878f3704b1268fb7638428369"
   },
   "/en/": {
-    "lastmod": "2026-12-08T13:29:54Z",
-    "fingerprint": "b6b281d042e07f81c06c09594b20a4ee5a56b78233edc5d62e821fb63709c31b"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "e5c45ce8fe4292a90b2f0c8d697c37806f9167b8d14d022012cdcb84fb6c364b"
   },
   "/en/portfolio": {
     "lastmod": "2026-11-20T02:57:04Z",
@@ -172,8 +176,8 @@
     "fingerprint": "5da88a6023592b45ab0e6c00b09c834388472e8ca579e2ceb94d2394aab4d471"
   },
   "/en/opencad": {
-    "lastmod": "2026-12-08T13:29:54Z",
-    "fingerprint": "69d3160ba8cb3563d66925db0c0c24edfecd8c9e022f0e055ee8f77a7c5b3036"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "33dcaa367647fbe4bd18b88736754ec62966f4a1d66c728f79c81d8618770204"
   },
   "/en/notes": {
     "lastmod": "2026-11-19T11:25:24Z",
@@ -212,36 +216,40 @@
     "fingerprint": "406913bb250d40d219d27577a134e0a96fdf897ca584d360848e80b975ce656f"
   },
   "/en/opencad/projects/dwg-dxf": {
-    "lastmod": "2026-12-08T12:55:28Z",
-    "fingerprint": "eb9c074e7066bc94382d63777205a269b76e7e741cdf313e52cfd531c2983a0e"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "060d58822983fae13827764ab755f7da828a85cb30c5f9b6dc04cd4bdb040a17"
   },
   "/en/opencad/projects/step-viewer": {
-    "lastmod": "2026-11-19T11:25:24Z",
-    "fingerprint": "ff3999cbaa3f947864bebd8aff6ab19b63e641573fe9f9499747bc4d73dee8d3"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "371446bebd9cfa9298fbc91a9840c336aceb21b1353dfb3d57dd612fada17e3d"
   },
   "/en/opencad/projects/skp-viewer": {
-    "lastmod": "2026-12-08T13:29:54Z",
-    "fingerprint": "0bbe1dcc47efb010a04bcc7c8f28861039201e79497afc9a0aceda68c4e1c97f"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "de19532f600cc5d4cdfff15dad02b6c17dd3afe2efd47cc9252f4028f95ea5eb"
   },
   "/en/opencad/projects/nc-viewer": {
-    "lastmod": "2026-11-19T11:25:24Z",
-    "fingerprint": "bbd364e0629aede0fad86fee1cec8287eb654367ea165631b170047f40ad6b42"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "1b8942ee57401b2c2a1d02dff4602891769dfc6dd0301f9b9ec69ab449e88a86"
+  },
+  "/en/opencad/projects/ifc-viewer": {
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "1df8fd53ea35697940962d21b87dcf572fd8cd1be61f8099df0adab8d43413d5"
   },
   "/en/opencad/projects/viewer3d": {
-    "lastmod": "2026-11-19T11:25:24Z",
-    "fingerprint": "a19ea09b86d9b460f5f7a781435b48bd4a7d20e2bd758d62bdaaabb88231e1bc"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "f8dcb5caf98b37b60689e8658499feadd797c639fb9a83bff2d71a593363f4b4"
   },
   "/en/sitemap": {
-    "lastmod": "2026-12-08T13:29:54Z",
-    "fingerprint": "a66e028eac29e7ec45cf5c09e8add9ed46fb406c155afbf2609bf75e36417f9d"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "513a87e6ba9ff931dfb0acacb40ba27ebf27ce263119164c6260b38a0ed87806"
   },
   "/en/contact": {
     "lastmod": "2026-11-20T02:57:04Z",
     "fingerprint": "b574a0e071e98ab1221ac7ea0e9616abe6ae472c5949ae1870b4de715d12d795"
   },
   "/ja/": {
-    "lastmod": "2026-12-08T13:33:26Z",
-    "fingerprint": "8969255109a923a775b7c4bc9408c808f10b97fde0dfeb43a4a8dc4a8c30a3f2"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "728bb73e9502d78a18dd996f55c9abcdbfb800877a44cb1ca9af7afbcfcd7e3b"
   },
   "/ja/portfolio": {
     "lastmod": "2026-11-20T02:57:04Z",
@@ -292,8 +300,8 @@
     "fingerprint": "0f4e6bcf77a44abdc2703ae27d6c19435b8f32dd471f9963ee05892f2e697f26"
   },
   "/ja/opencad": {
-    "lastmod": "2026-12-08T13:33:26Z",
-    "fingerprint": "6a864d806b61f20a6d8f452f36fcd4bcfcaf98bb68170b4eb40fdab05d47c161"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "22c35f22b226ecd720f230120c60535bc3536034620faece839c7886cc6003cc"
   },
   "/ja/notes": {
     "lastmod": "2026-11-20T02:57:04Z",
@@ -332,36 +340,40 @@
     "fingerprint": "dc189a053670fe501f0e6e71d9516bd52686caa5a705c949c4a9da11c157d082"
   },
   "/ja/opencad/projects/dwg-dxf": {
-    "lastmod": "2026-11-19T11:25:24Z",
-    "fingerprint": "a8e7bd25a60e37dd7fd49c053dbd0f2f821e7f51dc647a3d23aa39bd61afcebf"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "aa4fce699bec7cb5847718338f4c5dcce5b2faca2accdb51933ae5b352df7ab6"
   },
   "/ja/opencad/projects/step-viewer": {
-    "lastmod": "2026-11-19T11:25:24Z",
-    "fingerprint": "12950fd9ef4cda9a733704601d416d2338308fd4107f3aff86023528596fcf11"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "23df626598129f61aad235d85b997b573045d9e0dab47cbb20e230c52200cca7"
   },
   "/ja/opencad/projects/skp-viewer": {
-    "lastmod": "2026-12-08T13:33:26Z",
-    "fingerprint": "f8617681caf28de853d3566c61223f6ae44494f559d066054b43c917daa4c9da"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "2e41a59e769d40ef2fbf22e787abf77123277a9e7b0335abbc9762fe7279d9fd"
   },
   "/ja/opencad/projects/nc-viewer": {
-    "lastmod": "2026-11-19T11:25:24Z",
-    "fingerprint": "a506a5b93b073f1a6f14e6e8c426f975feacf43865e8d87b77ffb3169d74c8a3"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "e2603b88b0555e721f429e36598d8d7b3fc06c5aa20a6d0b13743f1d1f94a445"
+  },
+  "/ja/opencad/projects/ifc-viewer": {
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "b9124f4977bf2613d9ffaa8f6b59c1f2f69de8a7506ddd63d77baf56635b3e37"
   },
   "/ja/opencad/projects/viewer3d": {
-    "lastmod": "2026-11-19T11:25:24Z",
-    "fingerprint": "0c4f78741d1be46585fcea4a4b1257d9f75d7195cd579b7af08be2ec8927cf47"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "001dfd3d87ed6a5bec7479461a22d8293ef399cc1d6762f17a16757852f0f085"
   },
   "/ja/sitemap": {
-    "lastmod": "2026-12-08T13:29:54Z",
-    "fingerprint": "5b4abf87771fe00c5c28a9a19cc6da2cd5732c2730b7c098ca8c5444d1810ed9"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "552783237ddb83bd7f98f77f7068489dab10b5f3c3956b7d93ab26d5bb01d14c"
   },
   "/ja/contact": {
     "lastmod": "2026-11-20T02:57:04Z",
     "fingerprint": "52c0ca06b1e6506cbeef92bf07cc038798cd8f2ede34cc5ff0b1c4fb09e8ab7f"
   },
   "/zh-CN/": {
-    "lastmod": "2026-12-08T13:29:54Z",
-    "fingerprint": "ad8ea84131ed90bae5f4f886707845413dfc4691902b3b0d94b06b365479272f"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "a93d8e46af684e981110d8c4065f387ef021fa00e1c598d73ec1ccfd6fd77b28"
   },
   "/zh-CN/portfolio": {
     "lastmod": "2026-11-20T02:57:04Z",
@@ -412,8 +424,8 @@
     "fingerprint": "308be9daae5156f0cfc3c981b1571c3ea6bd65e9f83e4f25564bb7a9d676bb20"
   },
   "/zh-CN/opencad": {
-    "lastmod": "2026-12-08T13:33:26Z",
-    "fingerprint": "0d452779fc0d37bdb5606404a3a0939c02b53ab70ee106dac460ba50ad08cdda"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "b126eac589eafb9be1b4264570eee8ce6ca2cab15c0290b3a840dbc8dd072945"
   },
   "/zh-CN/notes": {
     "lastmod": "2026-11-19T11:25:24Z",
@@ -452,36 +464,40 @@
     "fingerprint": "d4636183df9348b8bd009a3af1bcc2e86c99515248460e7ee9ed14abc7b2aff0"
   },
   "/zh-CN/opencad/projects/dwg-dxf": {
-    "lastmod": "2026-11-19T11:25:24Z",
-    "fingerprint": "80d4c51899a31e351070c176a31f66a9fcf8bd7a66f2cd58efcc6c0362202a1e"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "5021278ed045993330f978465196c37ab2d61f11f44c3b2c7d2be9d9e56fb100"
   },
   "/zh-CN/opencad/projects/step-viewer": {
-    "lastmod": "2026-11-19T11:25:24Z",
-    "fingerprint": "a8d537d8db234c59cfe7d9d1947caa3d10a98acb03abb00ffa8c5541d9c11ed4"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "bf768e76ee0814592a00d8d3b3e3052bf5c3cfc50073d8a86b23e84fdb51a836"
   },
   "/zh-CN/opencad/projects/skp-viewer": {
-    "lastmod": "2026-12-08T13:33:26Z",
-    "fingerprint": "97334316a5b890b08f3d74b5c9e0abd9b7b5c3445df5b6fbe7a93a83fd139bc5"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "f7d1fc6f0e146ba8922e1dd21aa6b22a226260905774f8045063931aab8285da"
   },
   "/zh-CN/opencad/projects/nc-viewer": {
-    "lastmod": "2026-11-19T11:25:24Z",
-    "fingerprint": "ddf972e79a5e68f7d21363fa7a5a5916d269a15119aa37f95c404784d0f912ce"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "a6a75bbf1ab7b83e7028ab3753101aeb47789538f573115495d4ee478ada009d"
+  },
+  "/zh-CN/opencad/projects/ifc-viewer": {
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "4a2345306cd7f885e85ecf3ad0a87af3ec80bfc857da6f3d4071c9e54cd6f203"
   },
   "/zh-CN/opencad/projects/viewer3d": {
-    "lastmod": "2026-11-19T11:25:24Z",
-    "fingerprint": "c1b1f556d0f153f51eef8f7d3c7791ea65042d9dc554d4e1b5dda474f7d360e6"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "c80d8b7328890c332a10f1ab5def58644df725f0c2c344f8866752c65c7f9d6f"
   },
   "/zh-CN/sitemap": {
-    "lastmod": "2026-12-08T13:33:26Z",
-    "fingerprint": "cffd387f60ed8085365b04d25599df3db20b098ffbfb9b7d58fcccfa2c27b23e"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "17e1ce60e40cf4e50e27d042ee430af18408c4938fbe2809e791558d83cd42ae"
   },
   "/zh-CN/contact": {
     "lastmod": "2026-11-20T02:57:04Z",
     "fingerprint": "951930856753d65c1c5616e530650edc8991dc81118258b0b3bf73dc93318b90"
   },
   "/de/": {
-    "lastmod": "2026-12-08T13:29:54Z",
-    "fingerprint": "6f008f0d0f7eeab79d7f1fdbb3c2bdfb9e39bb788b1c0eaaefe71daff3a1f900"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "013b4264be209da531f97fe6676212d756fa81e3356531ead26a62a04453ce01"
   },
   "/de/portfolio": {
     "lastmod": "2026-11-20T02:57:04Z",
@@ -532,8 +548,8 @@
     "fingerprint": "f1362d04e743793083c848a580a55bc7631092741bfe7f88770c3d8dbc020c48"
   },
   "/de/opencad": {
-    "lastmod": "2026-12-08T13:29:54Z",
-    "fingerprint": "c9fe4fec7926561c26c6b2f729cef2aac18c369315ec92e743361598787ac790"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "cfd6674e9ba8de1f8f2f3b2a06bfb33cd960e991c1b41513a17013935ace32c1"
   },
   "/de/notes": {
     "lastmod": "2026-11-19T10:25:02Z",
@@ -572,28 +588,32 @@
     "fingerprint": "cb65ff7bfb9ec5f36852682ed877502e30bf0f02aca485df4317a183956927b3"
   },
   "/de/opencad/projects/dwg-dxf": {
-    "lastmod": "2026-11-19T11:25:24Z",
-    "fingerprint": "d7e04e74331715e91f091035595c774f5c95b447a6d6bad443617f3f40b1f4ea"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "122ded22d3d07dfb4e7035675bb8e72038c9ae9adbab70131cbcf9c1784fcd2f"
   },
   "/de/opencad/projects/step-viewer": {
-    "lastmod": "2026-11-19T11:25:24Z",
-    "fingerprint": "9e377f4a051fe531f227643e8ccc6f5e8d4b5eef17936320a0dbfaa90614976c"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "911cd40a6d6c7245d8fc7fff61aa9cabfcc3048e8987c9cf8afb266dd3daf3c9"
   },
   "/de/opencad/projects/skp-viewer": {
-    "lastmod": "2026-12-08T13:29:54Z",
-    "fingerprint": "ee464d4ecfdeab5750588a93d945d429facc21bb24dbe282f17ba3ec12de5222"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "312d045704248d1e4e380fd695979a13f4520341dafda7407e9f87873b704c01"
   },
   "/de/opencad/projects/nc-viewer": {
-    "lastmod": "2026-11-19T11:25:24Z",
-    "fingerprint": "27219d5510068ab634f3819894965409c9e7d0f682a56ea707ea426266f1d665"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "781862dffa2599f1483ed681fdb4c7f5a54dc00f155d22d79aa218782b396667"
+  },
+  "/de/opencad/projects/ifc-viewer": {
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "5804d3ccde5410c27e9ce9eecffcaaa8ace28b83ada6cd9d060607f1d58f68b1"
   },
   "/de/opencad/projects/viewer3d": {
-    "lastmod": "2026-11-19T11:25:24Z",
-    "fingerprint": "b32ba4884c53632d25691727aeef17e405060960376223aaf68143db5f4ffa5b"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "30a287a399c96320f821e4fa6848f633e9aed251786e052e091e11ce9e3c602b"
   },
   "/de/sitemap": {
-    "lastmod": "2026-12-08T13:29:54Z",
-    "fingerprint": "099bf95e02f80a771b0026c63e28860b363c79e384aeb18ebef59a071eb518b8"
+    "lastmod": "2026-12-08T18:06:46Z",
+    "fingerprint": "fa4894e6d6f0ffd2b7469a5693f512fa414d770e9ed2868c9d0ab5de54f39d4f"
   },
   "/de/contact": {
     "lastmod": "2026-11-20T02:57:04Z",

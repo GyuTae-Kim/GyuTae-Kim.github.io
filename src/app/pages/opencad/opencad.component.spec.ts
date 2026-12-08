@@ -30,11 +30,11 @@ describe('OpenCadComponent', () => {
     expect(external.every((link) => link.target === '_blank' && link.rel.includes('noopener'))).toBeTrue();
   });
 
-  it('keeps 2D capabilities separate and exposes the three published 3D apps with introductions', () => {
+  it('keeps 2D capabilities separate and exposes the four published 3D apps with introductions', () => {
     expect(page.querySelector('.tool-card .tool-meta')?.textContent).toContain('2D 도면');
     expect(page.querySelector('.tool-card')?.textContent).not.toMatch(/STEP|SKP|NC|3D/);
     expect(page.querySelectorAll('.plan-card').length).toBe(0);
-    for (const id of ['step', 'skp', 'nc']) {
+    for (const id of ['step', 'skp', 'nc', 'ifc']) {
       const card = page.querySelector(`#${id}-viewer`)!.closest('.tool-card')!;
       expect(card.querySelector(`a[href="https://gyutae-kim.github.io/opencad-${id}/"]`)).not.toBeNull();
       expect(card.querySelector(`a[href="/opencad/projects/${id}-viewer"]`)).not.toBeNull();
@@ -45,8 +45,8 @@ describe('OpenCadComponent', () => {
 
   it('preserves every published screenshot and prioritizes only the first image', () => {
     const shots = Array.from(page.querySelectorAll('.tool-shot img'));
-    expect(shots.length).toBe(4);
-    expect(shots.map((img) => img.getAttribute('fetchpriority'))).toEqual(['high', null, null, null]);
+    expect(shots.length).toBe(5);
+    expect(shots.map((img) => img.getAttribute('fetchpriority'))).toEqual(['high', null, null, null, null]);
     expect(shots.slice(1).every((img) => img.getAttribute('loading') === 'lazy')).toBeTrue();
     const skp = page.querySelector('#skp-viewer')!.closest('.tool-card')!;
     expect(skp.textContent).toContain('SketchUp 3~2027');
@@ -75,8 +75,18 @@ describe('OpenCadComponent', () => {
       'https://gyutae-kim.github.io/opencad-step/?sample',
       'https://gyutae-kim.github.io/opencad-skp/?sample',
       'https://gyutae-kim.github.io/opencad-nc/?sample',
+      'https://gyutae-kim.github.io/opencad-ifc/?sample',
     ]);
     expect(samples.every(link => link.textContent?.includes('예제로 먼저 보기'))).toBeTrue();
+  });
+
+  it('offers every published app in the format table, linking the IFC introduction for lack of a guide', () => {
+    const rows = Array.from(page.querySelectorAll('.file-choice-table tbody tr'));
+    expect(rows.length).toBe(5);
+    expect(Array.from(page.querySelectorAll('.tool-shortcuts a')).length).toBe(5);
+    const ifc = rows[4];
+    expect(ifc.querySelector('th a')!.getAttribute('href')).toBe('https://gyutae-kim.github.io/opencad-ifc/');
+    expect(ifc.querySelector('td a')!.getAttribute('href')).toBe('/opencad/projects/ifc-viewer');
   });
   it('links the embed demo without a language path and the install guide on GitHub', () => {
     const links = Array.from(page.querySelectorAll<HTMLAnchorElement>('.embed-links a'));

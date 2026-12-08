@@ -43,8 +43,10 @@ export interface OpenCadProject extends OpenCadTool {
 // d8f79bf, opencad-skp e5e6d7a, opencad-dwgdxf 1e89e01, opencad-viewer3d v0.9.1
 // b1839ec). The round-9 to round-24 pull requests were checked on 2026-10-30 after
 // they were merged (opencad-nc a4f8202, opencad-step 0a7c7ed, opencad-skp eeec5c6,
-// opencad-dwgdxf b3916a6, opencad-viewer3d v0.23.0 2f0d1d7). A demo is not a claim
-// that every file or machine is supported.
+// opencad-dwgdxf b3916a6, opencad-viewer3d v0.23.0 2f0d1d7). The IFC viewer was
+// checked on 2026-12-09 against the README lists of what it does and does not do
+// yet (opencad-ifc main 616f7df). A demo is not a claim that every file or
+// machine is supported.
 export const OPENCAD_PROJECTS: OpenCadProject[] = [
   {
     // The id stays the /opencad card anchor (#2d-viewer) that older links point to.
@@ -157,11 +159,36 @@ export const OPENCAD_PROJECTS: OpenCadProject[] = [
     limitations: ['장비마다 매크로·사이클·좌표계를 다르게 해석할 수 있습니다. 지원하는 G-code 형식이어도 모든 명령을 똑같이 재현하지는 못합니다.', 'Okuma OSP 프로그램은 알아보고 좌표계(G15 H)만 읽습니다. CALL, VC 변수 같은 Okuma 고유 문법은 그리지 않고 경고로 알립니다.', 'G53, G28처럼 기계 좌표로 가는 이동은 작업 원점의 기계 위치를 설정에 넣기 전까지 안전 높이로 추정해 점선으로 그립니다.', '공구 경로 화면과 소재 깎기 시뮬레이션만으로는 충돌이나 가공 품질을 알 수 없습니다. 시뮬레이션은 3축 높이맵으로 구한 근삿값이라 공구 홀더와 언더컷은 나타내지 못하고, 선반과 다축 프로그램은 깎아 보지 않습니다. 장비에 넣기 전에 원본 CAM과 장비 조건으로 따로 검증하세요.'],
   },
   {
+    id: 'ifc-viewer', path: '/opencad/projects/ifc-viewer',
+    name: 'OpenCAD IFC 뷰어', kind: '건축 BIM 모델',
+    searchTitle: 'OpenCAD IFC 뷰어 기능 | BIM 속성·일람표·편집',
+    extensions: ['.ifc', '.ifczip'],
+    summary: 'IFC 건축 BIM 모델을 설치 없이 브라우저에서 여는 무료 뷰어입니다. 공간 구조와 요소의 속성, 수량, 재질을 확인하고, 속성 값별로 색을 칠하거나 일람표를 CSV로 내보내며, 이름과 속성을 고쳐 IFC로 다시 저장합니다.',
+    introduction: '설계사나 협력사에서 받은 IFC 모델을 BIM 프로그램 없이 열어 층별 구성과 요소 정보를 확인하고, 필요하면 이름과 속성을 고쳐 다시 저장하는 도구입니다. 파서와 형상 처리, 저장 기능은 다른 IFC 라이브러리를 쓰지 않고 buildingSMART 공개 명세를 보고 새로 작성했습니다. 편집하지 않고 저장하면 원본과 바이트까지 같은 파일이 나오고, 편집하면 고친 개체만 바뀝니다. IFC 해석은 웹 워커에서, 3D 표시는 공통 OpenCAD 뷰어 코어에서 처리합니다.',
+    url: 'https://gyutae-kim.github.io/opencad-ifc/', source: 'https://github.com/GyuTae-Kim/opencad-ifc', sharedCore: true,
+    figure: {
+      base: 'assets/opencad/viewer-ifc',
+      alt: 'OpenCAD IFC 뷰어로 예제 2층 집을 연 화면. 가운데 3D 화면에서 1층 동쪽 외벽이 주황색으로 선택되어 있고, 왼쪽에 공간 트리, 오른쪽 패널에 그 벽의 기본 속성과 Pset_WallCommon, Qto_WallBaseQuantities 수량(길이 5600 mm, 높이 3000 mm), 재질 Concrete C30/37이 보입니다.',
+      caption: '예제 2층 집에서 외벽을 고른 화면',
+    },
+    features: [
+      { label: '형식', text: 'IFC2X3 TC1, IFC4 ADD2 TC1, IFC4X3 ADD2 스키마의 .ifc와 .ifczip 파일, 열기 진행 표시와 취소. 원점에서 1 km 넘게 떨어진 모델도 떨리지 않게 그림' },
+      { label: '탐색', text: '대지, 건물, 층, 실, 요소로 이어지는 공간 트리와 클래스별, 타입별, 층별 트리, 숨기기와 격리, X-ray, 3D 화면과 트리 양쪽에 함께 표시되는 선택' },
+      { label: '속성', text: '기본 속성, Pset, 단위가 붙은 Qto 수량, 타입에서 물려받은 속성, 재질과 재질 층, 분류, GUID 복사' },
+      { label: '검색', text: '클래스와 이름, 속성 조건으로 요소 찾기, 속성 값별 색칠과 범례' },
+      { label: '일람표', text: '클래스별, 층별로 묶은 개수와 수량 합계를 CSV로 저장' },
+      { label: '진단', text: '스키마, 작성 프로그램, 단위, 프록시 요소 비율, 층에 들지 않은 요소, 빠진 수량(Qto), 원점에서 떨어진 거리' },
+      { label: '편집', text: '이름, 속성, 분류 고치기와 되돌리기, 다시 하기. 새 GUID는 IFC 22자 형식으로 만들고, 저장 전에 결과 파일을 다시 읽어 확인' },
+    ],
+    steps: ['IFC 뷰어를 열고 「예제 열기」로 2층 집 예제를 확인합니다.', '「파일 열기」(Ctrl+O)로 .ifc·.ifczip 파일을 고르거나 창에 끌어다 놓습니다.', '공간 트리나 3D 화면에서 요소를 고르고, 오른쪽 패널에서 속성과 수량, 재질을 확인합니다.', '「속성별 색칠」로 속성 값에 따라 색을 칠하고, 「일람표」에서 수량을 CSV로 저장합니다. 이름이나 속성을 고쳤다면 「저장」(Ctrl+S)으로 IFC 파일을 다시 저장합니다.'],
+    limitations: ['이름, 속성, 분류만 고칩니다. 요소를 옮기거나 추가, 삭제하는 형상 편집은 아직 하지 않습니다.', '면적과 각도 측정, 섹션 박스 손잡이는 아직 없습니다. BCF 이슈, 여러 모델 겹쳐 보기, IDS 검사, 버전 비교, DXF 평면 출력도 지원하지 않습니다.', '개구부를 뚫지 못한 요소는 자르지 않은 형상 그대로 그립니다. 아주 큰 모델을 위해 형상 처리를 여러 워커로 나누는 기능은 아직 없고, 지금은 웹 워커 하나가 색인과 형상을 함께 맡습니다.', 'buildingSMART 공식 제품이 아닌 개인 오픈소스 프로젝트입니다. 납품이나 검토에 쓰는 모델은 원본 BIM 프로그램과 발주처 기준으로 다시 확인하세요.'],
+  },
+  {
     id: 'viewer3d', path: '/opencad/projects/viewer3d',
     name: 'OpenCAD 3D 뷰어 코어', kind: '개발자를 위한 WebGL2 라이브러리',
     searchTitle: 'WebGL2 3D 뷰어 코어 | OpenCAD 오픈소스 라이브러리',
     extensions: [], source: 'https://github.com/GyuTae-Kim/opencad-viewer3d',
-    summary: 'NC·STEP·SKP 뷰어가 함께 쓰는 WebGL2 3D 뷰어 라이브러리입니다. 파서가 넘긴 장면을 화면에 그리고, 선택과 측정을 맡습니다.',
+    summary: 'NC·STEP·SKP·IFC 뷰어가 함께 쓰는 WebGL2 3D 뷰어 라이브러리입니다. 파서가 넘긴 장면을 화면에 그리고, 선택과 측정을 맡습니다.',
     introduction: '파일을 해석하는 코드와 화면을 그리는 코드를 나눈 OpenCAD의 공통 라이브러리입니다. 삼각형 메시·선분·점으로 이루어진 Scene3d 장면을 받아 그리므로, 형식별 뷰어가 같은 조작과 측정 기능을 씁니다.',
     features: [
       { label: '표시', text: 'WebGL2, 음영·모서리·와이어프레임·X-ray, 그림자와 안개, 선분·점 그리기' },
@@ -169,10 +196,10 @@ export const OPENCAD_PROJECTS: OpenCadProject[] = [
       { label: '선택', text: 'BVH 기반 선택, 스냅 점이 수십만 개여도 빠르게 찾는 색인, 그룹별 표시와 외곽선 색, 고해상도 이미지 저장' },
       { label: '측정', text: '끝점, 중간점, 원 중심, 교차점, 수직점, 축 방향에 붙는 두 점 측정, Shift 방향 잠금과 다른 점에서 끌어온 축, 면 사이 최소 거리' },
       { label: '단면', text: '여러 단면 평면과 잘린 면 채우기, 큰 좌표에서도 떨리지 않는 그룹별 원점' },
-      { label: '연결', text: 'NC·STEP·SKP 파서와 공유하는 Scene3d 장면 형식, 스냅한 점을 앱이 실제 곡선과 곡면 위로 옮기는 보정 함수(refine), 메시 하나만 바꾸는 갱신(NC 소재 깎기용)' },
+      { label: '연결', text: 'NC·STEP·SKP·IFC 파서와 공유하는 Scene3d 장면 형식, 스냅한 점을 앱이 실제 곡선과 곡면 위로 옮기는 보정 함수(refine), 메시 하나만 바꾸는 갱신(NC 소재 깎기용)' },
     ],
-    steps: ['GitHub에서 설치·사용 예제와 Scene3d 타입을 확인합니다.', 'Viewer3d를 화면 요소에 연결하고 해석한 장면을 setScene으로 전달합니다.', '완성된 사용 예시는 NC·STEP·SKP 뷰어에서 예제를 열면 나옵니다.'],
-    limitations: ['개발용 라이브러리라 따로 여는 사이트는 없습니다. 파일은 형식에 맞는 뷰어에서 여세요.', '파일 해석 기능은 이 코어에 없고, NC·STEP·SKP 저장소가 각각 맡습니다.'],
+    steps: ['GitHub에서 설치·사용 예제와 Scene3d 타입을 확인합니다.', 'Viewer3d를 화면 요소에 연결하고 해석한 장면을 setScene으로 전달합니다.', '완성된 사용 예시는 NC·STEP·SKP·IFC 뷰어에서 예제를 열면 나옵니다.'],
+    limitations: ['개발용 라이브러리라 따로 여는 사이트는 없습니다. 파일은 형식에 맞는 뷰어에서 여세요.', '파일 해석 기능은 이 코어에 없고, NC·STEP·SKP·IFC 저장소가 각각 맡습니다.'],
   },
 ];
 

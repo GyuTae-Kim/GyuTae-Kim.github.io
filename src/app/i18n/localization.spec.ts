@@ -20,7 +20,7 @@ describe('localized navigation and text', () => {
     expect(translate('{0} 열기','en',['OpenCAD'])).toBe('Open OpenCAD');
   });
   it('switches published viewer links between every language without losing file parameters', () => {
-    for (const app of ['opencad-dwgdxf', 'opencad-step', 'opencad-skp', 'opencad-nc']) {
+    for (const app of ['opencad-dwgdxf', 'opencad-step', 'opencad-skp', 'opencad-nc', 'opencad-ifc']) {
       const root = `https://gyutae-kim.github.io/${app}/`;
       const query = '?sample=demo%20part.step#view';
       for (const from of ['ko', 'en', 'ja', 'zh-CN', 'de'] as Language[]) {
