@@ -113,7 +113,7 @@ export const OPENCAD_PROJECTS: OpenCadProject[] = [
     name: 'OpenCAD SketchUp 뷰어', kind: 'SketchUp 3D 모델',
     searchTitle: 'OpenCAD SKP 뷰어 기능 | 버전·태그·장면',
     extensions: ['.skp'],
-    summary: 'SketchUp 6~2026에서 저장한 SKP 파일을 브라우저에서 여는 무료 뷰어입니다. 태그·재질과 그룹·컴포넌트를 살펴보고, 장면 재생과 걷기로 공간을 둘러보며 거리와 각도를 잽니다.',
+    summary: 'SketchUp 3~2027에서 저장한 SKP 파일을 브라우저에서 여는 무료 뷰어입니다. 태그·재질과 그룹·컴포넌트를 살펴보고, 장면 재생과 걷기로 공간을 둘러보며 거리와 각도를 잽니다.',
     introduction: '가구·인테리어 설계의 SketchUp 모델을 전달받았을 때 브라우저에서 형태와 구성을 확인하는 도구입니다. 파일에 저장된 스타일과 장면, 그림자 설정을 따라 SketchUp에서 보던 모습에 가깝게 엽니다. 로컬 파일을 웹 워커에서 읽고 OpenCAD 3D 코어로 표시합니다.',
     url: 'https://gyutae-kim.github.io/opencad-skp/', source: 'https://github.com/GyuTae-Kim/opencad-skp', sharedCore: true,
     figure: {
@@ -122,7 +122,7 @@ export const OPENCAD_PROJECTS: OpenCadProject[] = [
       caption: '예제 집 모형을 연 화면',
     },
     features: [
-      { label: '형식', text: 'SketchUp 6, 7, 8과 2013~2026에서 저장한 .skp 파일. SketchUp 5 이하 파일은 아직 열지 못합니다.' },
+      { label: '형식', text: 'SketchUp 3~8과 2013~2027에서 저장한 .skp 파일' },
       { label: '탐색', text: '태그 켜고 끄기, 재질 확인, 이름으로 그룹과 컴포넌트 찾기, 면이나 모서리 하나만 골라 넓이와 길이 보기' },
       { label: '보기', text: '배경과 모서리 색(재질별 색 포함)까지 파일 스타일대로 열기, 일곱 가지 표시 방식, 그림자와 안개, 여러 단면과 단면 채우기' },
       { label: '장면', text: '장면 탭과 장면 재생, 벽에 막히고 바닥을 따라가는 걷기, 시야각 조절, 2점 투시' },
@@ -130,7 +130,7 @@ export const OPENCAD_PROJECTS: OpenCadProject[] = [
       { label: '모바일', text: '보기·측정 버튼만 한 줄에 두고 줄자·각도기는 길게 눌러 정밀 조준, 걷기는 조이스틱으로. 홈 화면에 추가하면 인터넷 없이도 열림' },
     ],
     steps: ['SKP 뷰어를 열고 「예제 열기」로 브라우저에서 만든 집 모형을 확인합니다.', '「열기」로 .skp 파일을 선택하거나 창 안으로 끌어다 놓습니다.', '태그·재질·구성 패널과 3D 화면에서 모델을 확인합니다. 장면이 있으면 장면 탭을 누르거나 ▶로 차례로 재생합니다.', '줄자(T)와 각도기로 거리와 각도를 재고, 「그림 저장」에서 PNG로 저장하거나 인쇄합니다.'],
-    limitations: ['SketchUp 3~5에서 저장한 아주 오래된 파일은 읽지 못합니다. 이런 파일을 열면 저장 버전을 알려 주니, SketchUp 6 이상에서 다시 저장한 뒤 여세요.', 'SketchUp 공식 제품이 아니며, 모델을 고치거나 SKP로 다시 저장할 수는 없습니다. 일부 재질과 객체는 원본과 다르게 보일 수 있습니다.'],
+    limitations: ['SketchUp 1·2에서 저장한 파일은 지원하지 않습니다. 해당 버전이라면 보낸 사람에게 SketchUp 3 이상에서 저장한 사본을 요청하세요.', 'SketchUp 공식 제품이 아니며, 모델을 고치거나 SKP로 다시 저장할 수는 없습니다. 일부 재질과 객체는 원본과 다르게 보일 수 있습니다.'],
   },
   {
     id: 'nc-viewer', path: '/opencad/projects/nc-viewer',
