@@ -45,8 +45,8 @@ export interface OpenCadProject extends OpenCadTool {
 // they were merged (opencad-nc a4f8202, opencad-step 0a7c7ed, opencad-skp eeec5c6,
 // opencad-dwgdxf b3916a6, opencad-viewer3d v0.23.0 2f0d1d7). The IFC viewer was
 // checked on 2026-12-09 against the README lists of what it does and does not do
-// yet (opencad-ifc main 616f7df). A demo is not a claim that every file or
-// machine is supported.
+// yet and its viewing tools in src/app/app.ts (opencad-ifc main 616f7df). A demo
+// is not a claim that every file or machine is supported.
 export const OPENCAD_PROJECTS: OpenCadProject[] = [
   {
     // The id stays the /opencad card anchor (#2d-viewer) that older links point to.
@@ -174,6 +174,7 @@ export const OPENCAD_PROJECTS: OpenCadProject[] = [
     features: [
       { label: '형식', text: 'IFC2X3 TC1, IFC4 ADD2 TC1, IFC4X3 ADD2 스키마의 .ifc와 .ifczip 파일, 열기 진행 표시와 취소. 원점에서 1 km 넘게 떨어진 모델도 떨리지 않게 그림' },
       { label: '탐색', text: '대지, 건물, 층, 실, 요소로 이어지는 공간 트리와 클래스별, 타입별, 층별 트리, 숨기기와 격리, X-ray, 3D 화면과 트리 양쪽에 함께 표시되는 선택' },
+      { label: '보기', text: '표준 뷰, X·Y·Z 단면, 고른 요소(없으면 보이는 요소 전체) 둘레의 섹션 박스, 그 층만 남기고 바닥에서 1.2 m 위를 잘라 위에서 평행 투영으로 보는 층 평면, 두 점 거리 측정(M), 화면 그림 PNG 저장' },
       { label: '속성', text: '기본 속성, Pset, 단위가 붙은 Qto 수량, 타입에서 물려받은 속성, 재질과 재질 층, 분류, GUID 복사' },
       { label: '검색', text: '클래스와 이름, 속성 조건으로 요소 찾기, 속성 값별 색칠과 범례' },
       { label: '일람표', text: '클래스별, 층별로 묶은 개수와 수량 합계를 CSV로 저장' },
@@ -181,7 +182,7 @@ export const OPENCAD_PROJECTS: OpenCadProject[] = [
       { label: '편집', text: '이름, 속성, 분류 고치기와 되돌리기, 다시 하기. 새 GUID는 IFC 22자 형식으로 만들고, 저장 전에 결과 파일을 다시 읽어 확인' },
     ],
     steps: ['IFC 뷰어를 열고 「예제 열기」로 2층 집 예제를 확인합니다.', '「파일 열기」(Ctrl+O)로 .ifc·.ifczip 파일을 고르거나 창에 끌어다 놓습니다.', '공간 트리나 3D 화면에서 요소를 고르고, 오른쪽 패널에서 속성과 수량, 재질을 확인합니다.', '「속성별 색칠」로 속성 값에 따라 색을 칠하고, 「일람표」에서 수량을 CSV로 저장합니다. 이름이나 속성을 고쳤다면 「저장」(Ctrl+S)으로 IFC 파일을 다시 저장합니다.'],
-    limitations: ['이름, 속성, 분류만 고칩니다. 요소를 옮기거나 추가, 삭제하는 형상 편집은 아직 하지 않습니다.', '면적과 각도 측정, 섹션 박스 손잡이는 아직 없습니다. BCF 이슈, 여러 모델 겹쳐 보기, IDS 검사, 버전 비교, DXF 평면 출력도 지원하지 않습니다.', '개구부를 뚫지 못한 요소는 자르지 않은 형상 그대로 그립니다. 아주 큰 모델을 위해 형상 처리를 여러 워커로 나누는 기능은 아직 없고, 지금은 웹 워커 하나가 색인과 형상을 함께 맡습니다.', 'buildingSMART 공식 제품이 아닌 개인 오픈소스 프로젝트입니다. 납품이나 검토에 쓰는 모델은 원본 BIM 프로그램과 발주처 기준으로 다시 확인하세요.'],
+    limitations: ['이름, 속성, 분류만 고칩니다. 요소를 옮기거나 추가, 삭제하는 형상 편집은 아직 하지 않습니다.', '면적과 각도는 재지 못하고 두 점 거리만 잽니다. 섹션 박스는 손잡이로 크기를 조절할 수 없습니다. BCF 이슈, 여러 모델 겹쳐 보기, IDS 검사, 버전 비교, DXF 평면 출력도 아직 지원하지 않습니다.', '개구부를 뚫지 못한 요소는 자르지 않은 형상 그대로 그립니다. 아주 큰 모델을 위해 형상 처리를 여러 워커로 나누는 기능은 아직 없고, 지금은 웹 워커 하나가 색인과 형상을 함께 맡습니다.', 'buildingSMART 공식 제품이 아닌 개인 오픈소스 프로젝트입니다. 납품이나 검토에 쓰는 모델은 원본 BIM 프로그램과 발주처 기준으로 다시 확인하세요.'],
   },
   {
     id: 'viewer3d', path: '/opencad/projects/viewer3d',
