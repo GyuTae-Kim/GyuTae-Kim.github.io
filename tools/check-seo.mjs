@@ -27,6 +27,8 @@ const paths = new Set(SEARCH_PAGES.flatMap((page) => [page.path, page.path.repla
 const hostedApps = new Set(OPENCAD_TOOLS.filter((tool) => tool.url).flatMap((tool) => LANGUAGES.map(({code}) => localizedHref(tool.url,code))));
 // Project pages on this host that the site links to but neither builds nor lists in its sitemaps (the opencad-site-kit embed demo).
 const linkedProjectPages = new Set(['https://gyutae-kim.github.io/opencad-site-kit/']);
+// Static pages copied from src/ (angular.json assets) at the site root: the privacy notice linked from the footer and the OpenCAD consent box.
+const staticPages = new Set(['/privacy.html']);
 const verification = JSON.parse(readFileSync(new URL('./search-verification.json', import.meta.url), 'utf8'));
 const checkedImages = new Set();
 // Detail covers must stay tied to their subject instead of falling back to a collection cover.
@@ -277,7 +279,7 @@ for (const page of SEARCH_PAGES) {
     for (const anchor of root.querySelectorAll('a[href]')) {
       const link = new URL(anchor.href);
       if (link.origin !== SITE_URL) continue;
-      assert.ok(paths.has(link.pathname) || paths.has(link.pathname.replace(/\/$/, '')) || hostedApps.has(link.origin + link.pathname) || linkedProjectPages.has(link.origin + link.pathname) || (link.pathname.startsWith('/assets/') && existsSync(join(outDir, decodeURIComponent(link.pathname)))), `${file}: unknown internal link ${link.pathname}`);
+      assert.ok(paths.has(link.pathname) || paths.has(link.pathname.replace(/\/$/, '')) || hostedApps.has(link.origin + link.pathname) || linkedProjectPages.has(link.origin + link.pathname) || (staticPages.has(link.pathname) && existsSync(join(outDir, link.pathname.slice(1)))) || (link.pathname.startsWith('/assets/') && existsSync(join(outDir, decodeURIComponent(link.pathname)))), `${file}: unknown internal link ${link.pathname}`);
       if (link.pathname === page.path && link.hash) {
         assert.ok(document.getElementById(decodeURIComponent(link.hash.slice(1))), `${file}: broken fragment ${link.hash}`);
       }
@@ -386,6 +388,17 @@ for (const [from, { url }] of Object.entries(movedApps)) {
   assert.ok(!moved.querySelector('noscript'), `${from}: refresh is unconditional`);
   assert.ok(raw.includes(`${JSON.stringify(url)} + location.search + location.hash`), `${from}: keeps query and fragment`);
   assert.ok(raw.includes(".content = '0;url=' + target; location.replace(target)"), `${from}: refresh and script share the complete destination`);
+}
+// AdSense authorizes this publisher for the whole site (OpenCAD app start screens; no ads on the portfolio pages).
+assert.equal(readFileSync(join(outDir, 'ads.txt'), 'utf8'), 'google.com, pub-9563144675568922, DIRECT, f08c47fec0942fa0\n', 'ads.txt at the site root names the AdSense publisher');
+// The privacy notice discloses Google Analytics and the OpenCAD start-screen AdSense cookies in every site language.
+const privacy = new JSDOM(readFileSync(join(outDir, 'privacy.html'), 'utf8')).window.document;
+assert.deepEqual([...privacy.querySelectorAll('main > section[id]')].map(section => section.id), LANGUAGES.map(({ code }) => code), 'privacy notice has one section per language');
+for (const section of privacy.querySelectorAll('main > section[id]')) {
+  assert.equal(section.lang, section.id, `privacy notice #${section.id}: language`);
+  assert.match(section.textContent, /Google Analytics/, `privacy notice #${section.id}: analytics`);
+  assert.match(section.textContent, /AdSense/, `privacy notice #${section.id}: ads`);
+  assert.ok(section.querySelector('a[href^="https://policies.google.com/technologies/ads"]'), `privacy notice #${section.id}: Google ad cookie policy`);
 }
 const notFound = new JSDOM(readFileSync(join(outDir, '404.html'), 'utf8'));
 assert.match(notFound.window.document.querySelector('meta[name="robots"]').content, /noindex/);
