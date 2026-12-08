@@ -1,4 +1,4 @@
-import { contactEvent, internalTraffic, navigationEvent } from './analytics';
+import { contactEvent, internalTraffic, navigationEvent, quietForAds } from './analytics';
 
 describe('Public SEO navigation measurement', () => {
   it('distinguishes sample launches and never sends a file URL or name', () => {
@@ -27,6 +27,13 @@ describe('Public SEO navigation measurement', () => {
     expect(JSON.stringify(email)).not.toMatch(/gmail|private/i);
     expect(contactEvent('https://github.com/GyuTae-Kim')).toEqual({ name: 'contact_open', params: { contact_method: 'github' } });
     for (const url of ['https://github.com/GyuTae-Kim/opencad-step', 'https://github.com/someone-else', 'http://github.com/GyuTae-Kim', 'https://gyutae-kim.github.io/contact']) expect(contactEvent(url)).toBeUndefined();
+  });
+});
+
+describe('OpenCAD app ads stay away from portfolio visits', () => {
+  it('marks portfolio sections, never OpenCAD introductions and guides', () => {
+    for (const path of ['/', '/portfolio/wedraw', '/en/research', '/notes', '/zh-CN/contact', '/404']) expect(quietForAds(path)).toBeTrue();
+    for (const path of ['/opencad', '/en/opencad', '/zh-CN/opencad/guides/open-skp', '/opencad/projects/nc-viewer']) expect(quietForAds(path)).toBeFalse();
   });
 });
 
