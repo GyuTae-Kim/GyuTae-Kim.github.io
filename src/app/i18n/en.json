@@ -2054,5 +2054,5 @@
   "ISO·KS 규격 볼트, 너트, 와셔, 깊은 홈 볼 베어링, 평행 키를 호칭 치수로 골라 3D STEP 모형과 2D DXF 도면으로 받습니다. 94가지 크기의 치수 표도 함께 있고, 만든 모형은 STEP 뷰어에서 바로 열어 볼 수 있습니다.": "Pick ISO and KS standard bolts, nuts, washers, deep groove ball bearings and parallel keys by nominal size and download a 3D STEP model and a 2D DXF drawing. Dimension tables for all 94 sizes are included, and the model opens straight in the STEP viewer.",
   "위챗 파일 열기": "Opening CAD files from WeChat",
   "안내": "Guide",
-  "위챗 대화로 받은 DWG·DXF·STEP·SKP·IFC·NC 파일을 컴퓨터와 휴대폰 브라우저에서 여는 방법입니다. 위챗 안 브라우저에서 저장이 막힐 때 브라우저로 옮기는 방법도 담았습니다.": "How to open DWG, DXF, STEP, SKP, IFC and NC files received in WeChat chats in a computer or phone browser, and how to switch to a regular browser when the WeChat in-app browser blocks saving."
+  "위챗 대화로 받은 DWG·DXF 도면 같은 CAD 파일을 컴퓨터와 휴대폰 브라우저에서 여는 방법입니다. 위챗 안 브라우저에서 저장이 막힐 때 브라우저로 옮기는 방법도 담았습니다.": "How to open DWG and DXF drawings and other CAD files received in WeChat chats in a computer or phone browser, and how to switch to a regular browser when the WeChat in-app browser blocks saving."
 }
