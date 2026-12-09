@@ -24,7 +24,9 @@ const titles = new Set();
 const descriptions = new Set();
 const paths = new Set(SEARCH_PAGES.flatMap((page) => [page.path, page.path.replace(/\/+$/, '') || '/']));
 // These linked applications belong to separate repositories on the same Pages host.
-const hostedApps = new Set(OPENCAD_TOOLS.filter((tool) => tool.url).flatMap((tool) => LANGUAGES.map(({code}) => localizedHref(tool.url,code))));
+// App roots and the tool pages inside them (toolPages), in every language.
+const appUrls = OPENCAD_TOOLS.filter((tool) => tool.url).flatMap((tool) => [tool.url, ...(tool.toolPages ?? []).map((page) => page.url)]);
+const hostedApps = new Set(appUrls.flatMap((url) => LANGUAGES.map(({code}) => localizedHref(url,code))));
 // Project pages on this host that the site links to but neither builds nor lists in its sitemaps (the opencad-site-kit embed demo).
 const linkedProjectPages = new Set(['https://gyutae-kim.github.io/opencad-site-kit/']);
 // Static pages copied from src/ (angular.json assets) at the site root: the privacy notice linked from the footer and the OpenCAD consent box.
@@ -116,7 +118,7 @@ for (const page of SEARCH_PAGES) {
     if (originalPath(page.path) === '/sitemap') {
       const links = new Set(Array.from(document.querySelectorAll('.directory-groups a')).map(link => link.href));
       for (const target of SEARCH_PAGES.filter(target => target.language === page.language && target.path !== page.path)) assert.ok(links.has(SITE_URL + target.path), `${file}: directory missing ${target.path}`);
-      for (const app of OPENCAD_TOOLS.filter(tool => tool.url)) assert.ok(links.has(localizedHref(app.url, page.language)), `${file}: directory missing app ${app.id}`);
+      for (const url of appUrls) assert.ok(links.has(localizedHref(url, page.language)), `${file}: directory missing app ${url}`);
     }
     assert.equal(document.querySelector('meta[name="description"]').content, page.description, file);
     assert.match(document.querySelector('meta[name="robots"]').content, /^index, follow/, file);
@@ -310,7 +312,7 @@ assert.deepEqual(Array.from(rootMap.window.document.querySelectorAll('url > loc'
 const localeUnion = [];
 for (const { code } of LANGUAGES) {
   const map = new JSDOM(readFileSync(join(outDir, `sitemap-${code}.xml`), 'utf8'), { contentType: 'text/xml' });
-  const expected = [...SEARCH_PAGES.filter(page => page.language === code).map(page => SITE_URL + page.path), ...OPENCAD_TOOLS.filter(tool => tool.url).map(tool => localizedHref(tool.url, code))];
+  const expected = [...SEARCH_PAGES.filter(page => page.language === code).map(page => SITE_URL + page.path), ...appUrls.map(url => localizedHref(url, code))];
   const found = Array.from(map.window.document.querySelectorAll('url > loc')).map(el => el.textContent);
   assert.deepEqual(found, expected, `${code}: exact language coverage`);
   localeUnion.push(...found);

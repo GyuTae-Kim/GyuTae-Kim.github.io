@@ -13,5 +13,6 @@ export class SiteDirectoryComponent {
     { title: 'OpenCAD와 파일 사용 안내', pages: SEARCH_PAGES.filter(page => page.path.startsWith('/opencad')) },
     { title: '개발 노트', pages: SEARCH_PAGES.filter(page => page.path.startsWith('/notes')) },
   ];
-  readonly apps = OPENCAD_TOOLS.filter(tool => tool.url);
+  // Each published app, followed by the tool pages inside it (DWG 버전 변환 under the DWG app).
+  readonly apps = OPENCAD_TOOLS.filter(tool => tool.url).flatMap(tool => [{ name: tool.name, url: tool.url! }, ...(tool.toolPages ?? []).map(page => ({ name: page.name, url: page.url }))]);
 }

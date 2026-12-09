@@ -2032,5 +2032,8 @@
   "buildingSMART 공식 제품이 아닌 개인 오픈소스 프로젝트입니다. 납품이나 검토에 쓰는 모델은 원본 BIM 프로그램과 발주처 기준으로 다시 확인하세요.": "Ein privates Open-Source-Projekt, kein offizielles buildingSMART-Produkt. Modelle für Abgabe oder Prüfung kontrollieren Sie bitte noch einmal in der ursprünglichen BIM-Software und nach den Vorgaben des Auftraggebers.",
   "IFC 무료 BIM 뷰어": "Kostenloser IFC-BIM-Viewer",
   "건축 모델 속성·수량 확인과 속성 편집": "Eigenschaften und Mengen von Gebäudemodellen prüfen, Eigenschaften bearbeiten",
-  "표준 뷰, X·Y·Z 단면, 고른 요소(없으면 보이는 요소 전체) 둘레의 섹션 박스, 그 층만 남기고 바닥에서 1.2 m 위를 잘라 위에서 평행 투영으로 보는 층 평면, 두 점 거리 측정(M), 화면 그림 PNG 저장": "Standardansichten, Schnitte in X, Y und Z, Schnittquader um die ausgewählten Bauteile (ohne Auswahl um alles Sichtbare), Geschossgrundriss, der nur dieses Geschoss zeigt, 1,2 m über dem Boden schneidet und von oben in Parallelprojektion darstellt, Abstandsmessung zwischen zwei Punkten (M), Bild als PNG speichern"
+  "표준 뷰, X·Y·Z 단면, 고른 요소(없으면 보이는 요소 전체) 둘레의 섹션 박스, 그 층만 남기고 바닥에서 1.2 m 위를 잘라 위에서 평행 투영으로 보는 층 평면, 두 점 거리 측정(M), 화면 그림 PNG 저장": "Standardansichten, Schnitte in X, Y und Z, Schnittquader um die ausgewählten Bauteile (ohne Auswahl um alles Sichtbare), Geschossgrundriss, der nur dieses Geschoss zeigt, 1,2 m über dem Boden schneidet und von oben in Parallelprojektion darstellt, Abstandsmessung zwischen zwei Punkten (M), Bild als PNG speichern",
+  "변환": "Konvertierung",
+  "DWG 버전 변환": "DWG-Versionskonverter",
+  "새 버전 AutoCAD로 저장한 도면을 AutoCAD 2018·2013·2010·2004·2000 형식으로 낮춰 저장합니다. 여러 파일을 한 번에 바꿔 ZIP으로 받습니다.": "Speichert Zeichnungen aus neueren AutoCAD-Versionen im Format AutoCAD 2018, 2013, 2010, 2004 oder 2000. Mehrere Dateien auf einmal umwandeln und als ZIP herunterladen."
 }

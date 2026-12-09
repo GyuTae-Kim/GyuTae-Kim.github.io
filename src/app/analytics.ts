@@ -39,7 +39,9 @@ export function navigationEvent(href: string, entryPoint?: string): { name: stri
     const url = new URL(href);
     if (url.protocol !== 'https:' || url.hostname !== HOST) return undefined;
     const path = url.pathname.replace(/\/(?:en|ja|zh-CN|de)\/?$/, '/');
-    const target = (Object.keys(PATHS) as AnalyticsTool[]).find(key => key !== 'portfolio' && path.replace(/\/$/, '') === PATHS[key].replace(/\/$/, ''));
+    // A tool page inside an app (opencad-site-kit tool pages) opens that app.
+    const app = path.replace(/^(\/opencad-dwgdxf\/)(?:dwg-version-converter|dwg-pdf-converter)\/?$/, '$1');
+    const target = (Object.keys(PATHS) as AnalyticsTool[]).find(key => key !== 'portfolio' && app.replace(/\/$/, '') === PATHS[key].replace(/\/$/, ''));
     if (target) {
       const params: Record<string, string> = { target_tool: target, launch_mode: url.searchParams.has('sample') ? 'sample' : url.searchParams.has('open') ? 'url' : 'empty' };
       if (entryPoint && ENTRY_POINTS.has(entryPoint)) params['entry_point'] = entryPoint;

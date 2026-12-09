@@ -2032,5 +2032,8 @@
   "buildingSMART 공식 제품이 아닌 개인 오픈소스 프로젝트입니다. 납품이나 검토에 쓰는 모델은 원본 BIM 프로그램과 발주처 기준으로 다시 확인하세요.": "This is a personal open-source project, not an official buildingSMART product. For models you will deliver or use in reviews, check them again in the original BIM application and against the client's requirements.",
   "IFC 무료 BIM 뷰어": "Free IFC BIM viewer",
   "건축 모델 속성·수량 확인과 속성 편집": "Inspect building model properties and quantities, edit properties",
-  "표준 뷰, X·Y·Z 단면, 고른 요소(없으면 보이는 요소 전체) 둘레의 섹션 박스, 그 층만 남기고 바닥에서 1.2 m 위를 잘라 위에서 평행 투영으로 보는 층 평면, 두 점 거리 측정(M), 화면 그림 PNG 저장": "Standard views, X, Y and Z sections, a section box around the selected elements (or everything visible when nothing is selected), a story plan that shows only that story, cut 1.2 m above the floor and seen from above in parallel projection, two-point distance measurement (M), PNG screenshots"
+  "표준 뷰, X·Y·Z 단면, 고른 요소(없으면 보이는 요소 전체) 둘레의 섹션 박스, 그 층만 남기고 바닥에서 1.2 m 위를 잘라 위에서 평행 투영으로 보는 층 평면, 두 점 거리 측정(M), 화면 그림 PNG 저장": "Standard views, X, Y and Z sections, a section box around the selected elements (or everything visible when nothing is selected), a story plan that shows only that story, cut 1.2 m above the floor and seen from above in parallel projection, two-point distance measurement (M), PNG screenshots",
+  "변환": "Convert",
+  "DWG 버전 변환": "DWG version converter",
+  "새 버전 AutoCAD로 저장한 도면을 AutoCAD 2018·2013·2010·2004·2000 형식으로 낮춰 저장합니다. 여러 파일을 한 번에 바꿔 ZIP으로 받습니다.": "Saves drawings from newer AutoCAD versions in AutoCAD 2018, 2013, 2010, 2004 or 2000 format. Convert several files at once and download them as a ZIP."
 }

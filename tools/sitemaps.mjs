@@ -22,7 +22,9 @@ export function writeSitemaps(outDir) {
   // The root property owns these URLs on the same host. List the app URLs
   // directly; processing this map never needs another repository's XML.
   // Their dates remain omitted because their source is owned elsewhere.
-  const publishedApps = apps.flatMap(({ url }) => LANGUAGES.map(({ code }) => ({
+  // Tool pages inside an app (toolPages) are listed the same way as the app roots.
+  const appUrls = apps.flatMap(({ url, toolPages }) => [url, ...(toolPages ?? []).map(page => page.url)]);
+  const publishedApps = appUrls.flatMap(url => LANGUAGES.map(({ code }) => ({
     url: localizedHref(url, code), language: code,
     // App HTML and app-owned maps remain authoritative for their annotations.
     versions: [],

@@ -2282,6 +2282,11 @@ app-icon.row-arrow {
   line-height: 1.6;
   word-break: keep-all;
 }
+.tool-page-summary {
+  display: block;
+  margin-top: 4px;
+  color: var(--muted);
+}
 .tool-actions {
   display: flex;
   flex-wrap: wrap;

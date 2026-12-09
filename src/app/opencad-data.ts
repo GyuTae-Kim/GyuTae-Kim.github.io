@@ -16,6 +16,10 @@ export interface OpenCadTool {
   features?: { label: string; text: string }[];
   // Drawn with the shared OpenCAD 3D core (opencad-viewer3d).
   sharedCore?: boolean;
+  // Single-purpose tools inside the app, each a page of its own with five language pages
+  // (opencad-site-kit tool pages, e.g. /opencad-dwgdxf/dwg-version-converter/). Listed in the
+  // root sitemap and linked from the hub and the project page.
+  toolPages?: { name: string; summary: string; url: string }[];
   figure?: {
     // Base path of <base>-720.webp and <base>-1440.webp (16:10 screenshots).
     base: string;
@@ -59,6 +63,9 @@ export const OPENCAD_PROJECTS: OpenCadProject[] = [
     introduction: '전달받은 DWG·DXF 도면을 CAD 프로그램 없이 브라우저에서 열고, 필요하면 고쳐서 다시 저장하는 2D 캐드입니다. 화면 배치와 명령 이름, 단축키는 AutoCAD와 같게 만들었습니다. 파일 해석과 장면 준비는 웹 워커에서, 화면 표시는 WebGL2로 처리합니다.',
     url: 'https://gyutae-kim.github.io/opencad-dwgdxf/',
     source: 'https://github.com/GyuTae-Kim/opencad-dwgdxf',
+    toolPages: [
+      { name: 'DWG 버전 변환', summary: '새 버전 AutoCAD로 저장한 도면을 AutoCAD 2018·2013·2010·2004·2000 형식으로 낮춰 저장합니다. 여러 파일을 한 번에 바꿔 ZIP으로 받습니다.', url: 'https://gyutae-kim.github.io/opencad-dwgdxf/dwg-version-converter/' },
+    ],
     features: [
       { label: '열기', text: 'DWG R13~R2018, DXF R12~R2018 파일과 빈 새 도면' },
       { label: '확인', text: '높이(Z)까지 포함한 거리와 여러 점을 이은 누적 거리, 각도, 면적과 질량 특성(MASSPROP) 측정, 도면층, 치수 목록, 문자 찾기' },
