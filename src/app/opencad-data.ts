@@ -158,6 +158,9 @@ export const OPENCAD_PROJECTS: OpenCadProject[] = [
     summary: 'G-code와 Heidenhain(대화식, DIN/ISO), 판재 가공 파일(woodWOP MPR, WangShi PGI, KDT XML)의 3D 공구 경로를 확인하는 무료 NC 뷰어입니다. 코드 줄과 이동을 맞춰 보고, 가공 순서를 재생하며 소재가 깎이는 모습도 보여 줍니다. 장비에 넣기 전에 확인할 줄은 경고로 알려 줍니다.',
     introduction: 'CNC 프로그램의 이동 순서와 공구 경로를 살펴보는 도구입니다. G-code의 직선·원호·나선 이동과 Heidenhain 프로그램을 해석하고, 코드 줄을 고르면 3D 경로에서 그 이동을, 경로를 고르면 해당 코드 줄을 보여 줍니다. Haas, Siemens처럼 제어기마다 다른 문법(G-code 형식)과 선반 프로그램은 파일 내용으로 알아보고 화면 위쪽 배너로 알려 줍니다. 주 프로그램과 부프로그램 파일을 함께 열면 한 작업으로 이어 읽습니다. 판재 가공 파일(MPR, PGI, XML)은 구멍과 홈, 포켓(자유 형상 포함), 윤곽 가공, 엣지밴딩을 판 위에 그리고, 가공 목록과 변수도 보여 줍니다. 재생한 자리까지 소재가 깎인 모습은 3축 높이맵으로 시뮬레이션하고, 급속 이동이 소재를 지나는 줄은 따로 알려 줍니다.',
     url: 'https://gyutae-kim.github.io/opencad-nc/', source: 'https://github.com/GyuTae-Kim/opencad-nc', sharedCore: true,
+    toolPages: [
+      { name: 'G코드·M코드 사전', label: '사전', summary: 'OpenCAD NC 뷰어가 읽는 G코드·M코드 173개를 ISO·Fanuc 계열, Heidenhain, Siemens 제어기별·갈래별 표로 찾아봅니다. 「재생」을 누르면 예제 프로그램의 공구 경로가 NC 뷰어에서 바로 재생됩니다.', url: 'https://gyutae-kim.github.io/opencad-nc/gcode-dictionary/' },
+    ],
     figure: {
       base: 'assets/opencad/viewer-nc',
       alt: 'OpenCAD NC 뷰어로 예제 G-code를 연 화면. 가운데에 바깥 윤곽, 원형 포켓, 드릴 구멍의 공구 경로가 공구마다 다른 색으로 보이고, 오른쪽 패널에 재생 막대와 G-code 줄 목록이 있습니다.',
