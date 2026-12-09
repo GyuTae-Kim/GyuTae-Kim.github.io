@@ -68,6 +68,7 @@ export const OPENCAD_PROJECTS: OpenCadProject[] = [
       { name: 'DWG 버전 변환', summary: '새 버전 AutoCAD로 저장한 도면을 AutoCAD 2018·2013·2010·2004·2000 형식으로 낮춰 저장합니다. 여러 파일을 한 번에 바꿔 ZIP으로 받습니다.', url: 'https://gyutae-kim.github.io/opencad-dwgdxf/dwg-version-converter/' },
       { name: 'DWG PDF 변환', summary: 'DWG·DXF 도면을 PDF로 저장합니다. 배치마다 용지 크기대로 한 쪽씩 넣거나 모형 범위를 용지에 맞추고, 흑백으로도 만들 수 있습니다. 여러 파일을 한 번에 바꿔 ZIP으로 받습니다.', url: 'https://gyutae-kim.github.io/opencad-dwgdxf/dwg-pdf-converter/' },
       { name: 'AutoCAD 명령어 사전', label: '사전', summary: 'OpenCAD DWG·DXF가 지원하는 AutoCAD 명령 512개의 이름·단축키·하는 일을 갈래별로 찾아봅니다. 「써 보기」를 누르면 예제 도면에서 그 명령이 바로 시작됩니다.', url: 'https://gyutae-kim.github.io/opencad-dwgdxf/autocad-commands/' },
+      { name: '위챗 파일 열기', label: '안내', summary: '위챗 대화로 받은 DWG·DXF·STEP·SKP·IFC·NC 파일을 컴퓨터와 휴대폰 브라우저에서 여는 방법입니다. 위챗 안 브라우저에서 저장이 막힐 때 브라우저로 옮기는 방법도 담았습니다.', url: 'https://gyutae-kim.github.io/opencad-dwgdxf/wechat/' },
     ],
     features: [
       { label: '열기', text: 'DWG R13~R2018, DXF R12~R2018 파일과 빈 새 도면' },
