@@ -17,6 +17,7 @@ describe('localized navigation and text', () => {
     expect(localizedHref('https://gyutae-kim.github.io/opencad-dwgdxf/dwg-version-converter/', 'zh-CN')).toBe('https://gyutae-kim.github.io/opencad-dwgdxf/dwg-version-converter/zh-CN/');
     expect(localizedHref('https://gyutae-kim.github.io/opencad-dwgdxf/dwg-version-converter/en/', 'ko')).toBe('https://gyutae-kim.github.io/opencad-dwgdxf/dwg-version-converter/');
     expect(localizedHref('https://gyutae-kim.github.io/opencad-step/step-stl-converter/', 'de')).toBe('https://gyutae-kim.github.io/opencad-step/step-stl-converter/de/');
+    expect(localizedHref('https://gyutae-kim.github.io/opencad-skp/skp-stl-converter/ja/', 'en')).toBe('https://gyutae-kim.github.io/opencad-skp/skp-stl-converter/en/');
   });
   it('translates data parameters while allowing sentence order to differ', () => {
     expect(translate('프로젝트','en')).toBe('Projects');
