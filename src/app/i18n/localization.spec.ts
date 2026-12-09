@@ -22,6 +22,7 @@ describe('localized navigation and text', () => {
     expect(localizedHref('https://gyutae-kim.github.io/opencad-dwgdxf/autocad-commands/', 'zh-CN')).toBe('https://gyutae-kim.github.io/opencad-dwgdxf/autocad-commands/zh-CN/');
     expect(localizedHref('https://gyutae-kim.github.io/opencad-nc/gcode-dictionary/', 'de')).toBe('https://gyutae-kim.github.io/opencad-nc/gcode-dictionary/de/');
     expect(localizedHref('https://gyutae-kim.github.io/opencad-step/standard-parts/ja/', 'ko')).toBe('https://gyutae-kim.github.io/opencad-step/standard-parts/');
+    expect(localizedHref('https://gyutae-kim.github.io/opencad-dwgdxf/wechat/', 'zh-CN')).toBe('https://gyutae-kim.github.io/opencad-dwgdxf/wechat/zh-CN/');
   });
   it('translates data parameters while allowing sentence order to differ', () => {
     expect(translate('프로젝트','en')).toBe('Projects');

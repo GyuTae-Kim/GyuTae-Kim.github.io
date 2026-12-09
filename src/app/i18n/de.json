@@ -2051,5 +2051,8 @@
   "OpenCAD NC 뷰어가 읽는 G코드·M코드 173개를 ISO·Fanuc 계열, Heidenhain, Siemens 제어기별·갈래별 표로 찾아봅니다. 「재생」을 누르면 예제 프로그램의 공구 경로가 NC 뷰어에서 바로 재생됩니다.": "Die 173 G-Codes und M-Codes, die der OpenCAD NC-Viewer liest, in Tabellen nach Steuerung (ISO/Fanuc-Familie, Heidenhain, Siemens) und Gruppe nachschlagen. „Abspielen“ öffnet ein Beispielprogramm im NC-Viewer und spielt seinen Werkzeugweg sofort ab.",
   "규격 부품 CAD 생성기": "Normteile-CAD-Generator",
   "생성기": "Generator",
-  "ISO·KS 규격 볼트, 너트, 와셔, 깊은 홈 볼 베어링, 평행 키를 호칭 치수로 골라 3D STEP 모형과 2D DXF 도면으로 받습니다. 94가지 크기의 치수 표도 함께 있고, 만든 모형은 STEP 뷰어에서 바로 열어 볼 수 있습니다.": "Schrauben, Muttern, Scheiben, Rillenkugellager und Passfedern nach ISO und KS in Nenngröße wählen und als 3D-STEP-Modell und 2D-DXF-Zeichnung herunterladen. Maßtabellen für alle 94 Größen sind dabei, und das Modell öffnet sich direkt im STEP-Viewer."
+  "ISO·KS 규격 볼트, 너트, 와셔, 깊은 홈 볼 베어링, 평행 키를 호칭 치수로 골라 3D STEP 모형과 2D DXF 도면으로 받습니다. 94가지 크기의 치수 표도 함께 있고, 만든 모형은 STEP 뷰어에서 바로 열어 볼 수 있습니다.": "Schrauben, Muttern, Scheiben, Rillenkugellager und Passfedern nach ISO und KS in Nenngröße wählen und als 3D-STEP-Modell und 2D-DXF-Zeichnung herunterladen. Maßtabellen für alle 94 Größen sind dabei, und das Modell öffnet sich direkt im STEP-Viewer.",
+  "위챗 파일 열기": "CAD-Dateien aus WeChat öffnen",
+  "안내": "Anleitung",
+  "위챗 대화로 받은 DWG·DXF·STEP·SKP·IFC·NC 파일을 컴퓨터와 휴대폰 브라우저에서 여는 방법입니다. 위챗 안 브라우저에서 저장이 막힐 때 브라우저로 옮기는 방법도 담았습니다.": "So öffnen Sie in WeChat-Chats empfangene DWG-, DXF-, STEP-, SKP-, IFC- und NC-Dateien im Browser auf Computer oder Smartphone – und wechseln in einen normalen Browser, wenn der WeChat-Browser das Speichern blockiert."
 }
