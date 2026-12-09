@@ -40,7 +40,7 @@ export function navigationEvent(href: string, entryPoint?: string): { name: stri
     if (url.protocol !== 'https:' || url.hostname !== HOST) return undefined;
     const path = url.pathname.replace(/\/(?:en|ja|zh-CN|de)\/?$/, '/');
     // A tool page inside an app (opencad-site-kit tool pages) opens that app.
-    const app = path.replace(/^(\/opencad-dwgdxf\/)(?:dwg-version-converter|dwg-pdf-converter|autocad-commands)\/?$|^(\/opencad-step\/)step-stl-converter\/?$|^(\/opencad-skp\/)skp-stl-converter\/?$|^(\/opencad-ifc\/)ifc-csv-converter\/?$|^(\/opencad-nc\/)gcode-dictionary\/?$/, '$1$2$3$4$5');
+    const app = path.replace(/^(\/opencad-dwgdxf\/)(?:dwg-version-converter|dwg-pdf-converter|autocad-commands)\/?$|^(\/opencad-step\/)(?:step-stl-converter|standard-parts)\/?$|^(\/opencad-skp\/)skp-stl-converter\/?$|^(\/opencad-ifc\/)ifc-csv-converter\/?$|^(\/opencad-nc\/)gcode-dictionary\/?$/, '$1$2$3$4$5');
     const target = (Object.keys(PATHS) as AnalyticsTool[]).find(key => key !== 'portfolio' && app.replace(/\/$/, '') === PATHS[key].replace(/\/$/, ''));
     if (target) {
       const params: Record<string, string> = { target_tool: target, launch_mode: url.searchParams.has('sample') ? 'sample' : url.searchParams.has('open') ? 'url' : 'empty' };
