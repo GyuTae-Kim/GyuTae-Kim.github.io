@@ -107,7 +107,7 @@ export const SEARCH_PAGES: SearchPage[] = [
   {
     path: '/opencad',
     title: '오픈캐드(OpenCAD) | 웹캐드·무료캐드·DWG DXF 편집',
-    description: '오픈캐드(OpenCAD)는 설치 없이 DWG·DXF 도면을 열고 편집·저장하는 웹캐드·무료캐드입니다. STEP·STP·스케치업 SKP·NC 뷰어도 제공합니다. 파일은 브라우저에서 처리하며, 무료 사용 조건과 형식별 지원 범위를 안내합니다.',
+    description: '오픈캐드(OpenCAD)는 설치 없이 DWG·DXF 도면을 열고 편집·저장하는 웹캐드·무료캐드입니다. STEP·STP·스케치업 SKP·NC·IFC 뷰어도 제공합니다. 파일은 브라우저에서 처리하며, 무료 사용 조건과 형식별 지원 범위를 안내합니다.',
     image: 'assets/og/opencad.jpg',
     imageAlt: 'OpenCAD 표지. DWG·DXF 도면, STEP·SKP 3D 모델, NC 공구 경로 뷰어 네 가지의 화면.',
     kind: 'CollectionPage',

@@ -55,10 +55,10 @@
   }
 }
 
-// The core's page shows the three viewers it draws: one large, two below.
+// The core's page shows the four viewers it draws: one large, three below.
 .core-shot-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 8px;
 
   img {
@@ -217,7 +217,8 @@
 
 .related-tools {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  // Five other projects (the 2D CAD, four 3D apps and the core, minus this page) fit one row.
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 16px;
   margin: 0;
   padding: 0;
@@ -315,7 +316,7 @@
   }
 
   .related-tools {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 

@@ -1812,6 +1812,42 @@
       ],
       "width": 1440,
       "height": 900
+    },
+    {
+      "path": "assets/opencad/viewer-ifc-1440.webp",
+      "source": ".runtime/image-localization-20261209/captures/viewer-ifc-de.png",
+      "sourceSha256": "693f997f3b00c095e056a08bffba38be7d7d9495e117df8aab897bd2ad9946dc",
+      "language": "de",
+      "layers": [],
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "path": "assets/opencad/viewer-ifc-1440.webp",
+      "source": ".runtime/image-localization-20261209/captures/viewer-ifc-en.png",
+      "sourceSha256": "a93df1e6782e2475f55c362ec527df784f21a4245b9b4714b296ae576b582388",
+      "language": "en",
+      "layers": [],
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "path": "assets/opencad/viewer-ifc-1440.webp",
+      "source": ".runtime/image-localization-20261209/captures/viewer-ifc-ja.png",
+      "sourceSha256": "b6b332ba73a984abf6973686701a89b2fbf0087d7413a2f2b387ed89dfcce622",
+      "language": "ja",
+      "layers": [],
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "path": "assets/opencad/viewer-ifc-1440.webp",
+      "source": ".runtime/image-localization-20261209/captures/viewer-ifc-zh-CN.png",
+      "sourceSha256": "b1481ff1540b78e512fe0c800415dc34f373f69071d7521e9d4f376214bbc6a4",
+      "language": "zh-CN",
+      "layers": [],
+      "width": 1440,
+      "height": 900
     }
   ]
 }

@@ -46,9 +46,24 @@ describe('OpenCadProjectComponent', () => {
     const shots = Array.from(page.querySelectorAll('.core-shot-grid img')).map((img) => img.getAttribute('src'));
     expect(shots).toEqual([
       '/assets/opencad/viewer-step-720.webp', '/assets/opencad/viewer-skp-720.webp', '/assets/opencad/viewer-nc-720.webp',
+      '/assets/opencad/viewer-ifc-720.webp',
     ]);
     expect(page.querySelector('a[href="https://gyutae-kim.github.io/opencad-viewer3d/"]')).toBeNull();
     expect(page.querySelector('.related-tools a[href="/opencad/projects/dwg-dxf"]')).not.toBeNull();
-    expect(page.querySelectorAll('.related-tools a').length).toBe(4);
+    expect(page.querySelectorAll('.related-tools a').length).toBe(5);
+  });
+
+  it('introduces the IFC viewer with its own screen and source, without a separate guide', async () => {
+    const page = await render('ifc-viewer');
+    expect(page.querySelector('.project-hero .tool-shot img')!.getAttribute('src')).toBe('/assets/opencad/viewer-ifc-1440.webp');
+    expect(page.querySelector('a[href="https://gyutae-kim.github.io/opencad-ifc/"]')).not.toBeNull();
+    expect(page.querySelector('a[href="https://github.com/GyuTae-Kim/opencad-ifc"]')).not.toBeNull();
+    expect(page.querySelector('[aria-labelledby="project-guides"]')).toBeNull();
+    expect(page.querySelectorAll('.step-strip li').length).toBe(4);
+    const features = Array.from(page.querySelectorAll('.feature-grid > div'));
+    expect(features.length).toBe(8);
+    expect(features[2].querySelector('dt')!.textContent).toBe('보기');
+    expect(features[2].textContent).toContain('층 평면');
+    expect(page.querySelector('.related-tools a[href="/opencad/projects/viewer3d"]')).not.toBeNull();
   });
 });

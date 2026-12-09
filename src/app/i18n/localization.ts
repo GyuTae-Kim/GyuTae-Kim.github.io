@@ -34,7 +34,7 @@ export function localizedHref(value: string, language: Language): string {
   const url = new URL(value);
   if (url.origin !== origin) return value;
   if (url.pathname.startsWith('/assets/')) return value;
-  const app = url.pathname.match(/^\/(2dcad-viewer|opencad-(?:dwgdxf|step|skp|nc))\/(?:en|ja|zh-CN|de)?\/?$/);
+  const app = url.pathname.match(/^\/(2dcad-viewer|opencad-(?:dwgdxf|step|skp|nc|ifc))\/(?:en|ja|zh-CN|de)?\/?$/);
   if (app) {
     const name = app[1] === '2dcad-viewer' ? 'opencad-dwgdxf' : app[1];
     url.pathname = `/${name}/${language === 'ko' ? '' : language + '/'}`;

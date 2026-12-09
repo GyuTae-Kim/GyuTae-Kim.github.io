@@ -15,4 +15,4 @@ for row in rows:
  else:images.run(['cwebp','-quiet','-q','88',source,'-o',target])
  small=images.target(row['path'].replace('-1440.','-720.'),lang)
  images.run(['cwebp','-quiet','-q','88','-resize','720','450',target,'-o',small])
-print('Exported 32 native screenshot variants; source capture bytes and filenames retained.')
+print(f'Exported {len(rows)*2} native screenshot variants; source capture bytes and filenames retained.')

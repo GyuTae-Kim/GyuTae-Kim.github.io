@@ -7,6 +7,7 @@
 [개인 속성 관리](https://analytics.google.com/analytics/web/?authuser=0#/a412270261p559257929/admin)
 
 홈페이지와 DWG/DXF·NC·STEP·SKP 웹앱은 GA4 속성 하나와 웹 데이터 스트림 하나를 공유한다.
+IFC 웹앱은 `opencad-site-kit`의 분석 설정에 `ifc`가 들어가기 전까지 이벤트를 보내지 않는다. 홈페이지에서 IFC 앱과 저장소로 가는 링크는 `target_tool=ifc`로 기록한다.
 측정 ID는 공개 설정인 `src/app/analytics-config.ts`에 둔다. 공통 코어 라이브러리에는 태그를 넣지 않는다.
 GitHub 저장소 방문은 웹앱 통계와 별개이며 저장소의 Insights → Traffic에서 확인한다.
 

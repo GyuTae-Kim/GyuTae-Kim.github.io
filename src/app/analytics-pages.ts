@@ -24,6 +24,7 @@ const NAMES: Record<string, [ContentGroup, string]> = {
   '/opencad/projects/step-viewer': ['OpenCAD 소개', 'OpenCAD 소개 | STEP 뷰어'],
   '/opencad/projects/skp-viewer': ['OpenCAD 소개', 'OpenCAD 소개 | SKP 뷰어'],
   '/opencad/projects/nc-viewer': ['OpenCAD 소개', 'OpenCAD 소개 | NC 뷰어'],
+  '/opencad/projects/ifc-viewer': ['OpenCAD 소개', 'OpenCAD 소개 | IFC 뷰어'],
   '/opencad/projects/viewer3d': ['OpenCAD 소개', 'OpenCAD 소개 | 3D 뷰어 코어'],
   '/opencad/guides/open-dwg-dxf': ['OpenCAD 가이드', 'OpenCAD 가이드 | DWG/DXF 열기'],
   '/opencad/guides/measure-export': ['OpenCAD 가이드', 'OpenCAD 가이드 | 측정과 내보내기'],
