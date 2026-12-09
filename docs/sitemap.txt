@@ -183,6 +183,11 @@ https://gyutae-kim.github.io/opencad-step/step-stl-converter/en/
 https://gyutae-kim.github.io/opencad-step/step-stl-converter/ja/
 https://gyutae-kim.github.io/opencad-step/step-stl-converter/zh-CN/
 https://gyutae-kim.github.io/opencad-step/step-stl-converter/de/
+https://gyutae-kim.github.io/opencad-step/standard-parts/
+https://gyutae-kim.github.io/opencad-step/standard-parts/en/
+https://gyutae-kim.github.io/opencad-step/standard-parts/ja/
+https://gyutae-kim.github.io/opencad-step/standard-parts/zh-CN/
+https://gyutae-kim.github.io/opencad-step/standard-parts/de/
 https://gyutae-kim.github.io/opencad-skp/
 https://gyutae-kim.github.io/opencad-skp/en/
 https://gyutae-kim.github.io/opencad-skp/ja/
