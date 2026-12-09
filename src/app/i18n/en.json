@@ -2048,5 +2048,8 @@
   "사전": "Dictionary",
   "OpenCAD DWG·DXF가 지원하는 AutoCAD 명령 512개의 이름·단축키·하는 일을 갈래별로 찾아봅니다. 「써 보기」를 누르면 예제 도면에서 그 명령이 바로 시작됩니다.": "Look up the names, shortcuts and functions of the 512 AutoCAD commands that OpenCAD DWG·DXF supports, grouped by category. \"Try it\" opens the sample drawing and starts that command right away.",
   "G코드·M코드 사전": "G-code and M-code dictionary",
-  "OpenCAD NC 뷰어가 읽는 G코드·M코드 173개를 ISO·Fanuc 계열, Heidenhain, Siemens 제어기별·갈래별 표로 찾아봅니다. 「재생」을 누르면 예제 프로그램의 공구 경로가 NC 뷰어에서 바로 재생됩니다.": "Look up the 173 G-codes and M-codes that OpenCAD NC Viewer reads, in tables by controller (ISO/Fanuc family, Heidenhain, Siemens) and category. \"Play\" opens a sample program in the NC Viewer and plays its toolpath right away."
+  "OpenCAD NC 뷰어가 읽는 G코드·M코드 173개를 ISO·Fanuc 계열, Heidenhain, Siemens 제어기별·갈래별 표로 찾아봅니다. 「재생」을 누르면 예제 프로그램의 공구 경로가 NC 뷰어에서 바로 재생됩니다.": "Look up the 173 G-codes and M-codes that OpenCAD NC Viewer reads, in tables by controller (ISO/Fanuc family, Heidenhain, Siemens) and category. \"Play\" opens a sample program in the NC Viewer and plays its toolpath right away.",
+  "규격 부품 CAD 생성기": "Standard parts CAD generator",
+  "생성기": "Generator",
+  "ISO·KS 규격 볼트, 너트, 와셔, 깊은 홈 볼 베어링, 평행 키를 호칭 치수로 골라 3D STEP 모형과 2D DXF 도면으로 받습니다. 94가지 크기의 치수 표도 함께 있고, 만든 모형은 STEP 뷰어에서 바로 열어 볼 수 있습니다.": "Pick ISO and KS standard bolts, nuts, washers, deep groove ball bearings and parallel keys by nominal size and download a 3D STEP model and a 2D DXF drawing. Dimension tables for all 94 sizes are included, and the model opens straight in the STEP viewer."
 }

@@ -106,6 +106,7 @@ export const OPENCAD_PROJECTS: OpenCadProject[] = [
     url: 'https://gyutae-kim.github.io/opencad-step/', source: 'https://github.com/GyuTae-Kim/opencad-step', sharedCore: true,
     toolPages: [
       { name: 'STEP STL 변환', summary: 'STEP·STP 3D 모델을 STL이나 OBJ로 저장합니다. 3D 프린팅 슬라이서나 다른 3D 프로그램에서 바로 열 수 있고, 여러 파일을 한 번에 바꿔 ZIP으로 받습니다.', url: 'https://gyutae-kim.github.io/opencad-step/step-stl-converter/' },
+      { name: '규격 부품 CAD 생성기', label: '생성기', summary: 'ISO·KS 규격 볼트, 너트, 와셔, 깊은 홈 볼 베어링, 평행 키를 호칭 치수로 골라 3D STEP 모형과 2D DXF 도면으로 받습니다. 94가지 크기의 치수 표도 함께 있고, 만든 모형은 STEP 뷰어에서 바로 열어 볼 수 있습니다.', url: 'https://gyutae-kim.github.io/opencad-step/standard-parts/' },
     ],
     figure: {
       base: 'assets/opencad/viewer-step',
