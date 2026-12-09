@@ -102,6 +102,9 @@ export const OPENCAD_PROJECTS: OpenCadProject[] = [
     summary: 'STEP·STP 3D CAD 파일을 설치 없이 브라우저에서 여는 무료 뷰어입니다. 조립 구조와 부품 속성을 확인하고, 구멍 지름과 면 사이 거리를 재며, 단면과 분해 보기로 안쪽까지 살펴봅니다.',
     introduction: '협력사에서 받은 STEP 모델을 CAD 프로그램 설치 없이 열어 부품과 조립 구조를 살펴보는 뷰어입니다. 부품끼리 겹치는 곳을 찾고, 부피와 질량은 화면용 삼각형이 아니라 B-rep 곡면을 적분해 구합니다. 측정 점도 곡선 모서리와 곡면에서는 실제 형상 위에 찍습니다. STEP 해석은 웹 워커에서, 3D 표시는 공통 OpenCAD 뷰어 코어에서 처리합니다.',
     url: 'https://gyutae-kim.github.io/opencad-step/', source: 'https://github.com/GyuTae-Kim/opencad-step', sharedCore: true,
+    toolPages: [
+      { name: 'STEP STL 변환', summary: 'STEP·STP 3D 모델을 STL이나 OBJ로 저장합니다. 3D 프린팅 슬라이서나 다른 3D 프로그램에서 바로 열 수 있고, 여러 파일을 한 번에 바꿔 ZIP으로 받습니다.', url: 'https://gyutae-kim.github.io/opencad-step/step-stl-converter/' },
+    ],
     figure: {
       base: 'assets/opencad/viewer-step',
       alt: 'OpenCAD STEP 뷰어로 예제 조립 모델을 연 화면. 가운데에 받침판 위의 블록 두 개와 핀, 고리가 3D로 보이고, 오른쪽 패널에 모델 트리와 부품별 보이기 목록이 있습니다.',
