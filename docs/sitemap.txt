@@ -198,6 +198,11 @@ https://gyutae-kim.github.io/opencad-nc/en/
 https://gyutae-kim.github.io/opencad-nc/ja/
 https://gyutae-kim.github.io/opencad-nc/zh-CN/
 https://gyutae-kim.github.io/opencad-nc/de/
+https://gyutae-kim.github.io/opencad-nc/gcode-dictionary/
+https://gyutae-kim.github.io/opencad-nc/gcode-dictionary/en/
+https://gyutae-kim.github.io/opencad-nc/gcode-dictionary/ja/
+https://gyutae-kim.github.io/opencad-nc/gcode-dictionary/zh-CN/
+https://gyutae-kim.github.io/opencad-nc/gcode-dictionary/de/
 https://gyutae-kim.github.io/opencad-ifc/
 https://gyutae-kim.github.io/opencad-ifc/en/
 https://gyutae-kim.github.io/opencad-ifc/ja/
