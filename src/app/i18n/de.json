@@ -2035,5 +2035,7 @@
   "표준 뷰, X·Y·Z 단면, 고른 요소(없으면 보이는 요소 전체) 둘레의 섹션 박스, 그 층만 남기고 바닥에서 1.2 m 위를 잘라 위에서 평행 투영으로 보는 층 평면, 두 점 거리 측정(M), 화면 그림 PNG 저장": "Standardansichten, Schnitte in X, Y und Z, Schnittquader um die ausgewählten Bauteile (ohne Auswahl um alles Sichtbare), Geschossgrundriss, der nur dieses Geschoss zeigt, 1,2 m über dem Boden schneidet und von oben in Parallelprojektion darstellt, Abstandsmessung zwischen zwei Punkten (M), Bild als PNG speichern",
   "변환": "Konvertierung",
   "DWG 버전 변환": "DWG-Versionskonverter",
-  "새 버전 AutoCAD로 저장한 도면을 AutoCAD 2018·2013·2010·2004·2000 형식으로 낮춰 저장합니다. 여러 파일을 한 번에 바꿔 ZIP으로 받습니다.": "Speichert Zeichnungen aus neueren AutoCAD-Versionen im Format AutoCAD 2018, 2013, 2010, 2004 oder 2000. Mehrere Dateien auf einmal umwandeln und als ZIP herunterladen."
+  "새 버전 AutoCAD로 저장한 도면을 AutoCAD 2018·2013·2010·2004·2000 형식으로 낮춰 저장합니다. 여러 파일을 한 번에 바꿔 ZIP으로 받습니다.": "Speichert Zeichnungen aus neueren AutoCAD-Versionen im Format AutoCAD 2018, 2013, 2010, 2004 oder 2000. Mehrere Dateien auf einmal umwandeln und als ZIP herunterladen.",
+  "DWG PDF 변환": "DWG-zu-PDF-Konverter",
+  "DWG·DXF 도면을 PDF로 저장합니다. 배치마다 용지 크기대로 한 쪽씩 넣거나 모형 범위를 용지에 맞추고, 흑백으로도 만들 수 있습니다. 여러 파일을 한 번에 바꿔 ZIP으로 받습니다.": "Speichert DWG- und DXF-Zeichnungen als PDF: je Layout eine Seite im Papierformat der Seiteneinrichtung oder die Modellausdehnung auf das Papier eingepasst, auch in Schwarzweiß. Mehrere Dateien auf einmal umwandeln und als ZIP herunterladen."
 }

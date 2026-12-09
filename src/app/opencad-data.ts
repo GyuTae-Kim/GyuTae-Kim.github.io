@@ -65,6 +65,7 @@ export const OPENCAD_PROJECTS: OpenCadProject[] = [
     source: 'https://github.com/GyuTae-Kim/opencad-dwgdxf',
     toolPages: [
       { name: 'DWG 버전 변환', summary: '새 버전 AutoCAD로 저장한 도면을 AutoCAD 2018·2013·2010·2004·2000 형식으로 낮춰 저장합니다. 여러 파일을 한 번에 바꿔 ZIP으로 받습니다.', url: 'https://gyutae-kim.github.io/opencad-dwgdxf/dwg-version-converter/' },
+      { name: 'DWG PDF 변환', summary: 'DWG·DXF 도면을 PDF로 저장합니다. 배치마다 용지 크기대로 한 쪽씩 넣거나 모형 범위를 용지에 맞추고, 흑백으로도 만들 수 있습니다. 여러 파일을 한 번에 바꿔 ZIP으로 받습니다.', url: 'https://gyutae-kim.github.io/opencad-dwgdxf/dwg-pdf-converter/' },
     ],
     features: [
       { label: '열기', text: 'DWG R13~R2018, DXF R12~R2018 파일과 빈 새 도면' },
