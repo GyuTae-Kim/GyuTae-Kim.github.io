@@ -35,7 +35,7 @@ export function localizedHref(value: string, language: Language): string {
   if (url.origin !== origin) return value;
   if (url.pathname.startsWith('/assets/')) return value;
   // App roots and the tool pages inside an app (opencad-site-kit tool pages) keep their language one level below.
-  const app = url.pathname.match(/^\/(2dcad-viewer|opencad-(?:dwgdxf|step|skp|nc|ifc))\/((?:dwg-version-converter|dwg-pdf-converter)\/)?(?:en|ja|zh-CN|de)?\/?$/);
+  const app = url.pathname.match(/^\/(2dcad-viewer|opencad-(?:dwgdxf|step|skp|nc|ifc))\/((?:dwg-version-converter|dwg-pdf-converter|step-stl-converter)\/)?(?:en|ja|zh-CN|de)?\/?$/);
   if (app) {
     const name = app[1] === '2dcad-viewer' ? 'opencad-dwgdxf' : app[1];
     url.pathname = `/${name}/${app[2] ?? ''}${language === 'ko' ? '' : language + '/'}`;

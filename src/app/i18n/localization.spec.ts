@@ -16,6 +16,7 @@ describe('localized navigation and text', () => {
     // A tool page inside an app keeps its language one level below the page, like the app root.
     expect(localizedHref('https://gyutae-kim.github.io/opencad-dwgdxf/dwg-version-converter/', 'zh-CN')).toBe('https://gyutae-kim.github.io/opencad-dwgdxf/dwg-version-converter/zh-CN/');
     expect(localizedHref('https://gyutae-kim.github.io/opencad-dwgdxf/dwg-version-converter/en/', 'ko')).toBe('https://gyutae-kim.github.io/opencad-dwgdxf/dwg-version-converter/');
+    expect(localizedHref('https://gyutae-kim.github.io/opencad-step/step-stl-converter/', 'de')).toBe('https://gyutae-kim.github.io/opencad-step/step-stl-converter/de/');
   });
   it('translates data parameters while allowing sentence order to differ', () => {
     expect(translate('프로젝트','en')).toBe('Projects');

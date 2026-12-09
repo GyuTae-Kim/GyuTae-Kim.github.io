@@ -11,6 +11,7 @@ describe('Public SEO navigation measurement', () => {
   it('counts a tool page inside an app as opening that app', () => {
     expect(navigationEvent('https://gyutae-kim.github.io/opencad-dwgdxf/dwg-version-converter/')?.params).toEqual({ target_tool: 'dwgdxf', launch_mode: 'empty' });
     expect(navigationEvent('https://gyutae-kim.github.io/opencad-dwgdxf/dwg-version-converter/de/')?.params).toEqual({ target_tool: 'dwgdxf', launch_mode: 'empty' });
+    expect(navigationEvent('https://gyutae-kim.github.io/opencad-step/step-stl-converter/ja/?sample')?.params).toEqual({ target_tool: 'step', launch_mode: 'sample' });
     expect(navigationEvent('https://gyutae-kim.github.io/opencad-dwgdxf/private-converter/')).toBeUndefined();
   });
   it('only records authored guide identities, including localized links', () => {
