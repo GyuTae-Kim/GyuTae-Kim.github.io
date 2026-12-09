@@ -2043,5 +2043,8 @@
   "SKP STL 변환": "SKP-zu-STL-Konverter",
   "스케치업 SKP 모델을 mm 단위 STL이나 OBJ로 저장합니다. 3D 프린팅 슬라이서나 다른 3D 프로그램에서 바로 열 수 있고, 여러 파일을 한 번에 바꿔 ZIP으로 받습니다.": "Speichert SketchUp-SKP-Modelle in Millimetern als STL oder OBJ, direkt in einem 3D-Druck-Slicer oder einem anderen 3D-Programm zu öffnen. Mehrere Dateien auf einmal umwandeln und als ZIP herunterladen.",
   "IFC CSV 변환": "IFC-CSV-Konverter",
-  "IFC(BIM) 모델의 요소 목록과 수량·속성을 Excel에서 바로 열리는 CSV 일람표로 저장합니다. 클래스·층·형식·재질별로 묶어 개수와 수량 합계를 내고, 여러 파일을 한 번에 변환합니다.": "Speichert Elementliste, Mengen und Eigenschaften eines IFC-(BIM-)Modells als CSV-Liste, die sich direkt in Excel öffnet. Nach Klasse, Geschoss, Typ oder Material gruppieren für Anzahlen und Mengensummen, mehrere Dateien auf einmal umwandeln."
+  "IFC(BIM) 모델의 요소 목록과 수량·속성을 Excel에서 바로 열리는 CSV 일람표로 저장합니다. 클래스·층·형식·재질별로 묶어 개수와 수량 합계를 내고, 여러 파일을 한 번에 변환합니다.": "Speichert Elementliste, Mengen und Eigenschaften eines IFC-(BIM-)Modells als CSV-Liste, die sich direkt in Excel öffnet. Nach Klasse, Geschoss, Typ oder Material gruppieren für Anzahlen und Mengensummen, mehrere Dateien auf einmal umwandeln.",
+  "AutoCAD 명령어 사전": "AutoCAD-Befehlsverzeichnis",
+  "사전": "Verzeichnis",
+  "OpenCAD DWG·DXF가 지원하는 AutoCAD 명령 512개의 이름·단축키·하는 일을 갈래별로 찾아봅니다. 「써 보기」를 누르면 예제 도면에서 그 명령이 바로 시작됩니다.": "Namen, Kurzbefehle und Funktionen der 512 AutoCAD-Befehle, die OpenCAD DWG·DXF unterstützt, nach Kategorien nachschlagen. „Ausprobieren“ öffnet die Beispielzeichnung und startet den Befehl sofort."
 }
