@@ -15,6 +15,7 @@ describe('Public SEO navigation measurement', () => {
     expect(navigationEvent('https://gyutae-kim.github.io/opencad-skp/skp-stl-converter/')?.params).toEqual({ target_tool: 'skp', launch_mode: 'empty' });
     expect(navigationEvent('https://gyutae-kim.github.io/opencad-ifc/ifc-csv-converter/zh-CN/')?.params).toEqual({ target_tool: 'ifc', launch_mode: 'empty' });
     expect(navigationEvent('https://gyutae-kim.github.io/opencad-dwgdxf/autocad-commands/en/')?.params).toEqual({ target_tool: 'dwgdxf', launch_mode: 'empty' });
+    expect(navigationEvent('https://gyutae-kim.github.io/opencad-nc/gcode-dictionary/ja/')?.params).toEqual({ target_tool: 'nc', launch_mode: 'empty' });
     expect(navigationEvent('https://gyutae-kim.github.io/opencad-dwgdxf/private-converter/')).toBeUndefined();
   });
   it('only records authored guide identities, including localized links', () => {
