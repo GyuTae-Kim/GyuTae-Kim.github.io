@@ -173,6 +173,11 @@ https://gyutae-kim.github.io/opencad-dwgdxf/autocad-commands/en/
 https://gyutae-kim.github.io/opencad-dwgdxf/autocad-commands/ja/
 https://gyutae-kim.github.io/opencad-dwgdxf/autocad-commands/zh-CN/
 https://gyutae-kim.github.io/opencad-dwgdxf/autocad-commands/de/
+https://gyutae-kim.github.io/opencad-dwgdxf/wechat/
+https://gyutae-kim.github.io/opencad-dwgdxf/wechat/en/
+https://gyutae-kim.github.io/opencad-dwgdxf/wechat/ja/
+https://gyutae-kim.github.io/opencad-dwgdxf/wechat/zh-CN/
+https://gyutae-kim.github.io/opencad-dwgdxf/wechat/de/
 https://gyutae-kim.github.io/opencad-step/
 https://gyutae-kim.github.io/opencad-step/en/
 https://gyutae-kim.github.io/opencad-step/ja/
