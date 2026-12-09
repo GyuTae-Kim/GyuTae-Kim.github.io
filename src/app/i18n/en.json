@@ -2039,5 +2039,7 @@
   "DWG PDF 변환": "DWG to PDF converter",
   "DWG·DXF 도면을 PDF로 저장합니다. 배치마다 용지 크기대로 한 쪽씩 넣거나 모형 범위를 용지에 맞추고, 흑백으로도 만들 수 있습니다. 여러 파일을 한 번에 바꿔 ZIP으로 받습니다.": "Saves DWG and DXF drawings as PDF: one page per layout at its page setup paper size, or the model extents fitted to the paper, in colour or black and white. Convert several files at once and download them as a ZIP.",
   "STEP STL 변환": "STEP to STL converter",
-  "STEP·STP 3D 모델을 STL이나 OBJ로 저장합니다. 3D 프린팅 슬라이서나 다른 3D 프로그램에서 바로 열 수 있고, 여러 파일을 한 번에 바꿔 ZIP으로 받습니다.": "Saves STEP and STP 3D models as STL or OBJ, ready to open in a 3D printing slicer or another 3D program. Convert several files at once and download them as a ZIP."
+  "STEP·STP 3D 모델을 STL이나 OBJ로 저장합니다. 3D 프린팅 슬라이서나 다른 3D 프로그램에서 바로 열 수 있고, 여러 파일을 한 번에 바꿔 ZIP으로 받습니다.": "Saves STEP and STP 3D models as STL or OBJ, ready to open in a 3D printing slicer or another 3D program. Convert several files at once and download them as a ZIP.",
+  "SKP STL 변환": "SKP to STL converter",
+  "스케치업 SKP 모델을 mm 단위 STL이나 OBJ로 저장합니다. 3D 프린팅 슬라이서나 다른 3D 프로그램에서 바로 열 수 있고, 여러 파일을 한 번에 바꿔 ZIP으로 받습니다.": "Saves SketchUp SKP models as STL or OBJ in millimetres, ready to open in a 3D printing slicer or another 3D program. Convert several files at once and download them as a ZIP."
 }

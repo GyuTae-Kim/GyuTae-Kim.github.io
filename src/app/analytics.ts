@@ -40,7 +40,7 @@ export function navigationEvent(href: string, entryPoint?: string): { name: stri
     if (url.protocol !== 'https:' || url.hostname !== HOST) return undefined;
     const path = url.pathname.replace(/\/(?:en|ja|zh-CN|de)\/?$/, '/');
     // A tool page inside an app (opencad-site-kit tool pages) opens that app.
-    const app = path.replace(/^(\/opencad-dwgdxf\/)(?:dwg-version-converter|dwg-pdf-converter)\/?$|^(\/opencad-step\/)step-stl-converter\/?$/, '$1$2');
+    const app = path.replace(/^(\/opencad-dwgdxf\/)(?:dwg-version-converter|dwg-pdf-converter)\/?$|^(\/opencad-step\/)step-stl-converter\/?$|^(\/opencad-skp\/)skp-stl-converter\/?$/, '$1$2$3');
     const target = (Object.keys(PATHS) as AnalyticsTool[]).find(key => key !== 'portfolio' && app.replace(/\/$/, '') === PATHS[key].replace(/\/$/, ''));
     if (target) {
       const params: Record<string, string> = { target_tool: target, launch_mode: url.searchParams.has('sample') ? 'sample' : url.searchParams.has('open') ? 'url' : 'empty' };
