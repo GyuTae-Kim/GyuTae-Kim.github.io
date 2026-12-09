@@ -75,6 +75,11 @@
             <dt>{{ (feature.label) | t }}</dt>
             <dd>{{ (feature.text) | t }}</dd>
           </div>
+          <!-- Tool pages inside the app (toolPages): a page of their own that search can find. -->
+          <div *ngFor="let page of tool.toolPages" class="tool-page-row">
+            <dt>{{ '변환' | t }}</dt>
+            <dd><a class="text-link" [href]="(page.url) | localLink">{{ (page.name) | t }}<app-icon name="arrow-right"></app-icon></a><span class="tool-page-summary">{{ (page.summary) | t }}</span></dd>
+          </div>
         </dl>
         <div class="tool-actions">
           <a class="button primary" [href]="(tool.url) | localLink" target="_blank" rel="noopener noreferrer"

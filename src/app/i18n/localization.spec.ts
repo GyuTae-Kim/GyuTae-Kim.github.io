@@ -13,6 +13,9 @@ describe('localized navigation and text', () => {
     expect(originalPath('/en?source=test')).toBe('/?source=test');
     expect(languageFromUrl('/not-a-language/opencad')).toBe('ko');
     expect(localizedHref('https://gyutae-kim.github.io/opencad-skp/?sample#view', 'ja')).toBe('https://gyutae-kim.github.io/opencad-skp/ja/?sample#view');
+    // A tool page inside an app keeps its language one level below the page, like the app root.
+    expect(localizedHref('https://gyutae-kim.github.io/opencad-dwgdxf/dwg-version-converter/', 'zh-CN')).toBe('https://gyutae-kim.github.io/opencad-dwgdxf/dwg-version-converter/zh-CN/');
+    expect(localizedHref('https://gyutae-kim.github.io/opencad-dwgdxf/dwg-version-converter/en/', 'ko')).toBe('https://gyutae-kim.github.io/opencad-dwgdxf/dwg-version-converter/');
   });
   it('translates data parameters while allowing sentence order to differ', () => {
     expect(translate('프로젝트','en')).toBe('Projects');
