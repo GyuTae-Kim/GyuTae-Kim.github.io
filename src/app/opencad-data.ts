@@ -180,6 +180,9 @@ export const OPENCAD_PROJECTS: OpenCadProject[] = [
     summary: 'IFC 건축 BIM 모델을 설치 없이 브라우저에서 여는 무료 뷰어입니다. 공간 구조와 요소의 속성, 수량, 재질을 확인하고, 속성 값별로 색을 칠하거나 일람표를 CSV로 내보내며, 이름과 속성을 고쳐 IFC로 다시 저장합니다.',
     introduction: '설계사나 협력사에서 받은 IFC 모델을 BIM 프로그램 없이 열어 층별 구성과 요소 정보를 확인하고, 필요하면 이름과 속성을 고쳐 다시 저장하는 도구입니다. 파서와 형상 처리, 저장 기능은 다른 IFC 라이브러리를 쓰지 않고 buildingSMART 공개 명세를 보고 새로 작성했습니다. 편집하지 않고 저장하면 원본과 바이트까지 같은 파일이 나오고, 편집하면 고친 개체만 바뀝니다. IFC 해석은 웹 워커에서, 3D 표시는 공통 OpenCAD 뷰어 코어에서 처리합니다.',
     url: 'https://gyutae-kim.github.io/opencad-ifc/', source: 'https://github.com/GyuTae-Kim/opencad-ifc', sharedCore: true,
+    toolPages: [
+      { name: 'IFC CSV 변환', summary: 'IFC(BIM) 모델의 요소 목록과 수량·속성을 Excel에서 바로 열리는 CSV 일람표로 저장합니다. 클래스·층·형식·재질별로 묶어 개수와 수량 합계를 내고, 여러 파일을 한 번에 변환합니다.', url: 'https://gyutae-kim.github.io/opencad-ifc/ifc-csv-converter/' },
+    ],
     figure: {
       base: 'assets/opencad/viewer-ifc',
       alt: 'OpenCAD IFC 뷰어로 예제 2층 집을 연 화면. 가운데 3D 화면에서 1층 동쪽 외벽이 주황색으로 선택되어 있고, 왼쪽에 공간 트리, 오른쪽 패널에 그 벽의 기본 속성과 Pset_WallCommon, Qto_WallBaseQuantities 수량(길이 5600 mm, 높이 3000 mm), 재질 Concrete C30/37이 보입니다.',
