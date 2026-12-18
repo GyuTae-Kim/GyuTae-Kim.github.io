@@ -20,6 +20,7 @@ https://gyutae-kim.github.io/opencad/guides/open-skp
 https://gyutae-kim.github.io/opencad/guides/check-nc-toolpath
 https://gyutae-kim.github.io/notes/cad-cam-feature-recognition
 https://gyutae-kim.github.io/notes/furniture-manufacturing-data
+https://gyutae-kim.github.io/notes/ifc-quantities-properties
 https://gyutae-kim.github.io/opencad/guides/choose-cad-format
 https://gyutae-kim.github.io/opencad/projects/dwg-dxf
 https://gyutae-kim.github.io/opencad/projects/step-viewer
@@ -51,6 +52,7 @@ https://gyutae-kim.github.io/en/opencad/guides/open-skp
 https://gyutae-kim.github.io/en/opencad/guides/check-nc-toolpath
 https://gyutae-kim.github.io/en/notes/cad-cam-feature-recognition
 https://gyutae-kim.github.io/en/notes/furniture-manufacturing-data
+https://gyutae-kim.github.io/en/notes/ifc-quantities-properties
 https://gyutae-kim.github.io/en/opencad/guides/choose-cad-format
 https://gyutae-kim.github.io/en/opencad/projects/dwg-dxf
 https://gyutae-kim.github.io/en/opencad/projects/step-viewer
@@ -82,6 +84,7 @@ https://gyutae-kim.github.io/ja/opencad/guides/open-skp
 https://gyutae-kim.github.io/ja/opencad/guides/check-nc-toolpath
 https://gyutae-kim.github.io/ja/notes/cad-cam-feature-recognition
 https://gyutae-kim.github.io/ja/notes/furniture-manufacturing-data
+https://gyutae-kim.github.io/ja/notes/ifc-quantities-properties
 https://gyutae-kim.github.io/ja/opencad/guides/choose-cad-format
 https://gyutae-kim.github.io/ja/opencad/projects/dwg-dxf
 https://gyutae-kim.github.io/ja/opencad/projects/step-viewer
@@ -113,6 +116,7 @@ https://gyutae-kim.github.io/zh-CN/opencad/guides/open-skp
 https://gyutae-kim.github.io/zh-CN/opencad/guides/check-nc-toolpath
 https://gyutae-kim.github.io/zh-CN/notes/cad-cam-feature-recognition
 https://gyutae-kim.github.io/zh-CN/notes/furniture-manufacturing-data
+https://gyutae-kim.github.io/zh-CN/notes/ifc-quantities-properties
 https://gyutae-kim.github.io/zh-CN/opencad/guides/choose-cad-format
 https://gyutae-kim.github.io/zh-CN/opencad/projects/dwg-dxf
 https://gyutae-kim.github.io/zh-CN/opencad/projects/step-viewer
@@ -144,6 +148,7 @@ https://gyutae-kim.github.io/de/opencad/guides/open-skp
 https://gyutae-kim.github.io/de/opencad/guides/check-nc-toolpath
 https://gyutae-kim.github.io/de/notes/cad-cam-feature-recognition
 https://gyutae-kim.github.io/de/notes/furniture-manufacturing-data
+https://gyutae-kim.github.io/de/notes/ifc-quantities-properties
 https://gyutae-kim.github.io/de/opencad/guides/choose-cad-format
 https://gyutae-kim.github.io/de/opencad/projects/dwg-dxf
 https://gyutae-kim.github.io/de/opencad/projects/step-viewer
