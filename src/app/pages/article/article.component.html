@@ -67,6 +67,7 @@
         <li><a [routerLink]="'/notes/cad-cam-feature-recognition' | localLink" fragment="cam">{{ 'Autodesk Fusion CAM 자동화' | t }}</a></li>
         <li><a [routerLink]="'/notes/furniture-manufacturing-data' | localLink" fragment="bill-of-materials">{{ 'SketchUp 부품표(BOM)' | t }}</a></li>
         <li><a [routerLink]="'/notes/furniture-manufacturing-data' | localLink" fragment="production">{{ 'CNC 판재 회전·뒤집기' | t }}</a></li>
+        <li><a [routerLink]="'/notes/ifc-quantities-properties' | localLink" fragment="quantities">{{ 'IFC 수량(Qto)과 속성 세트' | t }}</a></li>
       </ul>
     </nav>
     <div class="note-list"><article *ngFor="let note of notes"><p class="eyebrow">{{ (note.category) | t }}</p><h2><a [routerLink]="(note.path) | localLink">{{ (note.title) | t }}</a></h2><p>{{ (note.description) | t }}</p><a class="text-link" [routerLink]="(note.path) | localLink">{{ '글 읽기' | t }}<app-icon name="arrow-right"></app-icon></a></article></div>
