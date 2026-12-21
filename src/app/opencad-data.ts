@@ -50,8 +50,10 @@ export interface OpenCadProject extends OpenCadTool {
 // they were merged (opencad-nc a4f8202, opencad-step 0a7c7ed, opencad-skp eeec5c6,
 // opencad-dwgdxf b3916a6, opencad-viewer3d v0.23.0 2f0d1d7). The IFC viewer was
 // checked on 2026-12-09 against the README lists of what it does and does not do
-// yet and its viewing tools in src/app/app.ts (opencad-ifc main 616f7df). A demo
-// is not a claim that every file or machine is supported.
+// yet and its viewing tools in src/app/app.ts (opencad-ifc main 616f7df). The 3D core's
+// large-model, broken-input, keyboard and texture notes follow its README at v0.51.0
+// (opencad-viewer3d 972d344), checked on 2026-12-21. A demo is not a claim that every
+// file or machine is supported.
 export const OPENCAD_PROJECTS: OpenCadProject[] = [
   {
     // The id stays the /opencad card anchor (#2d-viewer) that older links point to.
@@ -214,7 +216,7 @@ export const OPENCAD_PROJECTS: OpenCadProject[] = [
     searchTitle: 'WebGL2 3D 뷰어 코어 | OpenCAD 오픈소스 라이브러리',
     extensions: [], source: 'https://github.com/GyuTae-Kim/opencad-viewer3d',
     summary: 'NC·STEP·SKP·IFC 뷰어가 함께 쓰는 WebGL2 3D 뷰어 라이브러리입니다. 파서가 넘긴 장면을 화면에 그리고, 선택과 측정을 맡습니다.',
-    introduction: '파일을 해석하는 코드와 화면을 그리는 코드를 나눈 OpenCAD의 공통 라이브러리입니다. 삼각형 메시·선분·점으로 이루어진 Scene3d 장면을 받아 그리므로, 형식별 뷰어가 같은 조작과 측정 기능을 씁니다.',
+    introduction: '파일을 해석하는 코드와 화면을 그리는 코드를 나눈 OpenCAD의 공통 라이브러리입니다. 삼각형 메시·선분·점으로 이루어진 Scene3d 장면을 받아 그리므로, 형식별 뷰어가 같은 조작과 측정 기능을 씁니다. 다른 3D 엔진이나 그래픽 라이브러리 없이 WebGL2로 직접 작성했습니다. Scene3d는 여러 해석기가 함께 쓰는 약속이라, 판을 올릴 때 기존 필드의 뜻은 바꾸지 않고 선택 필드만 더합니다.',
     features: [
       { label: '표시', text: 'WebGL2, 음영·모서리·와이어프레임·X-ray, 그림자와 안개, 선분·점 그리기' },
       { label: '조작', text: '회전·이동·확대, 터치 조작, 뷰 큐브와 표준 뷰, 바닥을 따라가는 걷기' },
@@ -222,9 +224,13 @@ export const OPENCAD_PROJECTS: OpenCadProject[] = [
       { label: '측정', text: '끝점, 중간점, 원 중심, 교차점, 수직점, 축 방향에 붙는 두 점 측정, Shift 방향 잠금과 다른 점에서 끌어온 축, 면 사이 최소 거리' },
       { label: '단면', text: '여러 단면 평면과 잘린 면 채우기, 큰 좌표에서도 떨리지 않는 그룹별 원점' },
       { label: '연결', text: 'NC·STEP·SKP·IFC 파서와 공유하는 Scene3d 장면 형식, 스냅한 점을 앱이 실제 곡선과 곡면 위로 옮기는 보정 함수(refine), 메시 하나만 바꾸는 갱신(NC 소재 깎기용)' },
+      { label: '큰 모형', text: '같은 부품을 여러 자리에 놓은 조립은 같은 메시끼리 한 번에 그립니다(정의 12개 × 자리 3,000개에서 그리기 호출 6,004회 → 28회). 확대해 화면 밖에 있는 메시는 그리지 않고, 아주 큰 배열은 프레임마다 나눠 GPU에 올립니다. 실제 GPU에서 선분 300만 개·삼각형 100만 개를 끊김 없이 돌립니다.' },
+      { label: '깨진 입력', text: '해석기가 깨진 파일에서 만든 NaN·무한대 좌표, 정점 수를 넘는 색인, 길이가 맞지 않는 배열이 와도 예외나 빈 화면 없이 깨진 부분만 빼고 그린 뒤, 무엇을 고쳤는지 앱에 알립니다.' },
+      { label: '키보드·터치', text: '키보드 화살표로 화면 위 커서를 옮기고 Tab으로 붙잡을 점을 차례로 바꾼 뒤 Enter로 찍습니다(AutoCAD 객체 스냅의 Tab 돌리기와 같은 방식). 터치는 10화소 넘게 움직여야 회전하고, 고르기 허용 거리는 14화소입니다.' },
+      { label: '무늬', text: 'PNG·JPEG·GIF·WebP·BMP 무늬 그림과 무늬 좌표, 법선·거칠기·금속성 그림. 한 장의 긴 변은 2048화소, 전체 GPU 메모리는 약 256 MB까지 쓰고, 넘으면 모든 무늬를 같은 비율로 줄입니다.' },
     ],
     steps: ['GitHub에서 설치·사용 예제와 Scene3d 타입을 확인합니다.', 'Viewer3d를 화면 요소에 연결하고 해석한 장면을 setScene으로 전달합니다.', '완성된 사용 예시는 NC·STEP·SKP·IFC 뷰어에서 예제를 열면 나옵니다.'],
-    limitations: ['개발용 라이브러리라 따로 여는 사이트는 없습니다. 파일은 형식에 맞는 뷰어에서 여세요.', '파일 해석 기능은 이 코어에 없고, NC·STEP·SKP·IFC 저장소가 각각 맡습니다.'],
+    limitations: ['개발용 라이브러리라 따로 여는 사이트는 없습니다. 파일은 형식에 맞는 뷰어에서 여세요.', '파일 해석 기능은 이 코어에 없고, NC·STEP·SKP·IFC 저장소가 각각 맡습니다.', '거칠기·금속성 그림은 받지만, 조명 계산에는 반사광 퍼짐(거칠기)과 금속성만 넣습니다.'],
   },
 ];
 

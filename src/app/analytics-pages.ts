@@ -36,6 +36,9 @@ const NAMES: Record<string, [ContentGroup, string]> = {
   '/notes/cad-cam-feature-recognition': ['개발 노트', '개발 노트 | CAD/CAM 특징 인식'],
   '/notes/furniture-manufacturing-data': ['개발 노트', '개발 노트 | 가구 제조 데이터'],
   '/notes/ifc-quantities-properties': ['개발 노트', '개발 노트 | IFC 수량·속성'],
+  '/notes/sketchup-skp-parsing': ['개발 노트', '개발 노트 | SKP 파일 해석'],
+  '/notes/step-brep-tessellation': ['개발 노트', '개발 노트 | STEP 삼각화·STL'],
+  '/notes/nc-gcode-simulation': ['개발 노트', '개발 노트 | G-code 해석·소재 깎기'],
   '/contact': ['연락', '포트폴리오 | 연락'],
   '/sitemap': ['포트폴리오', '포트폴리오 | 전체 페이지'],
 };
