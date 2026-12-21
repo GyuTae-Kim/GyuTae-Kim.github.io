@@ -56,8 +56,8 @@
     "fingerprint": "a7c01e14153a4d9c357f8fb2ae221a4b31d41e91790d4b391a65713657c335bc"
   },
   "/notes": {
-    "lastmod": "2026-12-18T11:25:36Z",
-    "fingerprint": "c3f2f4e93593d1c67c24d6288cfe6e0a754e5700be2a3bb4a6fd310b7de308a7"
+    "lastmod": "2026-12-21T02:55:10Z",
+    "fingerprint": "791bd15e0aec1ee7069b5d3fd5af993725d9d692c1e503660b95a6dc64335de4"
   },
   "/opencad/guides/open-dwg-dxf": {
     "lastmod": "2026-11-20T02:57:04Z",
@@ -91,6 +91,18 @@
     "lastmod": "2026-12-18T12:10:20Z",
     "fingerprint": "106868c70dced9b3e754e9d90fe37649b3f52dd1aec8086445139ca04e2e11fe"
   },
+  "/notes/sketchup-skp-parsing": {
+    "lastmod": "2026-12-21T02:48:56Z",
+    "fingerprint": "8d209b79e0832dfcfc261ed2fd2c6d033fb3ce50c66fde1d455566aa33131526"
+  },
+  "/notes/step-brep-tessellation": {
+    "lastmod": "2026-12-21T02:48:56Z",
+    "fingerprint": "584641ba84456a8bce16babee7f1a9b823828293885a8f47f1cd8c5db68f68e2"
+  },
+  "/notes/nc-gcode-simulation": {
+    "lastmod": "2026-12-21T02:48:56Z",
+    "fingerprint": "5f3aee41a78322d93aea717e1c5e5b6732883b3159b9d93140dd405b1fff6a63"
+  },
   "/opencad/guides/choose-cad-format": {
     "lastmod": "2026-11-20T02:57:04Z",
     "fingerprint": "cc480c46caa7477ff31a3ded54ca8cfbad5c06569e583ad57484de5ceeb617ab"
@@ -116,12 +128,12 @@
     "fingerprint": "5c3873133c3753c8fbc74c357cd8fce6b2c895aa8fb40e537f00a44cdf120eda"
   },
   "/opencad/projects/viewer3d": {
-    "lastmod": "2026-12-08T18:06:46Z",
-    "fingerprint": "a21107e7c348a31ab1edaba22ebfe3718d9a1187948dca71e7a8d5d8b031b520"
+    "lastmod": "2026-12-21T02:48:56Z",
+    "fingerprint": "ed2287e4d64c79ed5eb042c6931bc38c9cc7b2d65502d0e820c731d33dfc4045"
   },
   "/sitemap": {
-    "lastmod": "2026-12-18T11:25:36Z",
-    "fingerprint": "477d1e16b229e73b5badd72e37cbb05bf70c2573bf514ca34beac4d79d9e18c2"
+    "lastmod": "2026-12-21T02:48:56Z",
+    "fingerprint": "d2b1a248720b8fdaff97fcfc0b9207c62b51aed0b4ba4cf14bc975f5df2f8ca2"
   },
   "/contact": {
     "lastmod": "2026-11-20T02:57:04Z",
@@ -184,8 +196,8 @@
     "fingerprint": "fe0087493f24fe20e43002c593f74987e6c27e499142b4b702d8d054cdee3d98"
   },
   "/en/notes": {
-    "lastmod": "2026-12-18T11:25:36Z",
-    "fingerprint": "9f256648d6a1028f85320b9e91e06cf3b1186179277e17351fae5ed8f0726aef"
+    "lastmod": "2026-12-21T02:55:10Z",
+    "fingerprint": "ce3de38ba5e80cf31362edbdbc035d198fd47d9f88053d0bc2b55e809ffb1ff8"
   },
   "/en/opencad/guides/open-dwg-dxf": {
     "lastmod": "2026-12-08T12:55:28Z",
@@ -219,6 +231,18 @@
     "lastmod": "2026-12-18T12:10:20Z",
     "fingerprint": "cf145951e05fd5a24f9139268fffd189d6cf94c4a80d54f602bca2719679ef55"
   },
+  "/en/notes/sketchup-skp-parsing": {
+    "lastmod": "2026-12-21T02:48:56Z",
+    "fingerprint": "99daabd18a5fc56bd70f9e94e9d6cca3815d45c5f52b0fbea8f17df6b0e3fdf9"
+  },
+  "/en/notes/step-brep-tessellation": {
+    "lastmod": "2026-12-21T02:48:56Z",
+    "fingerprint": "62ca20d1b595137a880c2afc676946b4bcadb04d83514e545a49d0070008bd34"
+  },
+  "/en/notes/nc-gcode-simulation": {
+    "lastmod": "2026-12-21T02:48:56Z",
+    "fingerprint": "749cfb9ad316364fd6131e0fa4ad762dfccf1c6fe6988c0e6f2906b4e89e28b0"
+  },
   "/en/opencad/guides/choose-cad-format": {
     "lastmod": "2026-11-20T02:57:04Z",
     "fingerprint": "406913bb250d40d219d27577a134e0a96fdf897ca584d360848e80b975ce656f"
@@ -244,12 +268,12 @@
     "fingerprint": "588a75132b9e4fd4196f95ece48c208f5b11840fc3116d8092112637d6898b61"
   },
   "/en/opencad/projects/viewer3d": {
-    "lastmod": "2026-12-08T18:19:00Z",
-    "fingerprint": "07d22d708394f8e16f3b783e4149c44ff8125a4fbf377bd88fcd5185e9bdf846"
+    "lastmod": "2026-12-21T02:48:56Z",
+    "fingerprint": "8742011f78cc5c9a1db178a7e2d2bc0a9437db667cde54ebc4051de5dbfd89de"
   },
   "/en/sitemap": {
-    "lastmod": "2026-12-18T11:25:36Z",
-    "fingerprint": "7e793d3e123f4f0f6cfdf37d7a2e9df22e61e565f013e0f9b422bafc4da31964"
+    "lastmod": "2026-12-21T02:48:56Z",
+    "fingerprint": "54295eb02ba73525bfbea133822ded92bb9ded6e71421f4533930bf273731d96"
   },
   "/en/contact": {
     "lastmod": "2026-11-20T02:57:04Z",
@@ -312,8 +336,8 @@
     "fingerprint": "73a3cc2e316f7d2549e60220bc4fbe1810988f85ab267f0b357e2713ebe6bd50"
   },
   "/ja/notes": {
-    "lastmod": "2026-12-18T11:25:36Z",
-    "fingerprint": "8392837db61a761f1ea05d93da2180c8427cd3c20535874ad4a2533b6ae7d1ef"
+    "lastmod": "2026-12-21T02:55:10Z",
+    "fingerprint": "5b0dd998c96f8df5256b0d31ea3b907528ab2de89c69f095daa3ea5a726eca54"
   },
   "/ja/opencad/guides/open-dwg-dxf": {
     "lastmod": "2026-11-20T02:57:04Z",
@@ -347,6 +371,18 @@
     "lastmod": "2026-12-18T12:10:20Z",
     "fingerprint": "07ba1d0bc3e5acd0139a3e178f7c4a25cc58e24483c5f1345cf7d732e13bd309"
   },
+  "/ja/notes/sketchup-skp-parsing": {
+    "lastmod": "2026-12-21T02:48:56Z",
+    "fingerprint": "dc0b65b385d6433a8a77645f7189b29ebd6cb2e3eae4812ee173b052baf9b66f"
+  },
+  "/ja/notes/step-brep-tessellation": {
+    "lastmod": "2026-12-21T02:48:56Z",
+    "fingerprint": "b2c3da2ebd392cb0e76339d216588f003375f0320dd1b09a06733249682a02de"
+  },
+  "/ja/notes/nc-gcode-simulation": {
+    "lastmod": "2026-12-21T02:57:49Z",
+    "fingerprint": "bad549922b449d65fd6a5ffbba5700d03b9939cce0f2cfedbfe9e759df929273"
+  },
   "/ja/opencad/guides/choose-cad-format": {
     "lastmod": "2026-11-20T02:57:04Z",
     "fingerprint": "dc189a053670fe501f0e6e71d9516bd52686caa5a705c949c4a9da11c157d082"
@@ -372,12 +408,12 @@
     "fingerprint": "77ec25d71807027383446426632d55d453f32a2c976ab4cc491f667670c1697b"
   },
   "/ja/opencad/projects/viewer3d": {
-    "lastmod": "2026-12-09T08:16:44Z",
-    "fingerprint": "25f788f725f2e1efc2bf0082aab24bfd2d21e3ffcd5b10e7b516458ebc6b2315"
+    "lastmod": "2026-12-21T02:48:56Z",
+    "fingerprint": "594d0b046590f1ec0a00d9241053c8c6ecb853efae7993fd66a3757c59a050f3"
   },
   "/ja/sitemap": {
-    "lastmod": "2026-12-18T11:25:36Z",
-    "fingerprint": "99504ba2e70281a1ff3c5b3ac82578f452df042d85eda2fe53228f82954f50dd"
+    "lastmod": "2026-12-21T02:48:56Z",
+    "fingerprint": "eb2e558bd38aed9e5371e5e285935a841361f55898afc4116feeb4b2e55db14a"
   },
   "/ja/contact": {
     "lastmod": "2026-11-20T02:57:04Z",
@@ -440,8 +476,8 @@
     "fingerprint": "36a349988ee07754e57a00f6fe3bafcd7dad4c1ffd0fa08fdcc79039f37bdd46"
   },
   "/zh-CN/notes": {
-    "lastmod": "2026-12-18T11:25:36Z",
-    "fingerprint": "e481b325f5323b6471c2e89e94db9a127dc2e2088fe15d251ef37194ce1dec39"
+    "lastmod": "2026-12-21T02:55:10Z",
+    "fingerprint": "56adcbf041741358082d50d103ef106a65bdc85c1bd4efbc7bade168945c62ce"
   },
   "/zh-CN/opencad/guides/open-dwg-dxf": {
     "lastmod": "2026-11-19T15:51:50Z",
@@ -475,6 +511,18 @@
     "lastmod": "2026-12-18T12:10:20Z",
     "fingerprint": "c2b8844ba12c4f7161a68f9863347ebd6ffdb3057796d10417331536327a8c0b"
   },
+  "/zh-CN/notes/sketchup-skp-parsing": {
+    "lastmod": "2026-12-21T02:48:56Z",
+    "fingerprint": "e544ae4b80ad190f26434780bc681c34beb3ddcdb02bcb95ecbcbf6d78be61d4"
+  },
+  "/zh-CN/notes/step-brep-tessellation": {
+    "lastmod": "2026-12-21T02:48:56Z",
+    "fingerprint": "6a2a6149a495010a422652d17ee5a2dec36ddfa4d33d17eb2bb5588b20b1f0b6"
+  },
+  "/zh-CN/notes/nc-gcode-simulation": {
+    "lastmod": "2026-12-21T02:48:56Z",
+    "fingerprint": "58b6975f752d6fc9e8fd5863c1aeda8f45c01404c492ce20073e12e2037fec13"
+  },
   "/zh-CN/opencad/guides/choose-cad-format": {
     "lastmod": "2026-11-20T02:57:04Z",
     "fingerprint": "d4636183df9348b8bd009a3af1bcc2e86c99515248460e7ee9ed14abc7b2aff0"
@@ -500,12 +548,12 @@
     "fingerprint": "b1cc2f9c361b7a1f3492055112c22ccba945528ce38746295012c1bba02e672b"
   },
   "/zh-CN/opencad/projects/viewer3d": {
-    "lastmod": "2026-12-09T08:16:44Z",
-    "fingerprint": "ae543d53fbdeb284b18c708c9c269c4a08ccad0a152442cd54909b751d08dd34"
+    "lastmod": "2026-12-21T02:48:56Z",
+    "fingerprint": "dba6e28e8c7edca5991389ec5ebbf028cfd9c4cc6725c767501aaa8177ad9e61"
   },
   "/zh-CN/sitemap": {
-    "lastmod": "2026-12-18T11:25:36Z",
-    "fingerprint": "badeb6ff60cd678f62c480a887069615056749147a1752575b8dfda5f48256d1"
+    "lastmod": "2026-12-21T02:48:56Z",
+    "fingerprint": "88d1cd95b2392ba512a41b5ae12c14fb5486405162f6ffa711757fc32098c476"
   },
   "/zh-CN/contact": {
     "lastmod": "2026-11-20T02:57:04Z",
@@ -568,8 +616,8 @@
     "fingerprint": "a11d48c7068f99d0677f5c4e75443bd7d2a3efdb25126c157efae4ce699f5a3f"
   },
   "/de/notes": {
-    "lastmod": "2026-12-18T11:25:36Z",
-    "fingerprint": "2ac4fa48f88fdb8d87a7e8f66ae3eee7a06adb754730bf13c8aa8d60b8c00e74"
+    "lastmod": "2026-12-21T02:55:10Z",
+    "fingerprint": "a62b44b908c392ece5c0a4e3580e50feca081eb2b94600489aa84636bec4176b"
   },
   "/de/opencad/guides/open-dwg-dxf": {
     "lastmod": "2026-11-19T15:51:50Z",
@@ -603,6 +651,18 @@
     "lastmod": "2026-12-18T12:10:20Z",
     "fingerprint": "10c47faebc60edd993cf7864752f79467dfa45a5f67b3110cc23d1e766d6301b"
   },
+  "/de/notes/sketchup-skp-parsing": {
+    "lastmod": "2026-12-21T02:48:56Z",
+    "fingerprint": "c08de0f288fa075bcd1dbd22720d8cc02bad2c351eccfb6bca509cc8364cd5de"
+  },
+  "/de/notes/step-brep-tessellation": {
+    "lastmod": "2026-12-21T02:48:56Z",
+    "fingerprint": "77c816694c0838649e5b374075a3d29b6606717fa84f4655ce1621cb4ea05c3d"
+  },
+  "/de/notes/nc-gcode-simulation": {
+    "lastmod": "2026-12-21T02:48:56Z",
+    "fingerprint": "b5762185ec6803fdfb84a005318ab846c7314ea2df9a031dfb3d4b3a57d8d987"
+  },
   "/de/opencad/guides/choose-cad-format": {
     "lastmod": "2026-11-20T02:57:04Z",
     "fingerprint": "cb65ff7bfb9ec5f36852682ed877502e30bf0f02aca485df4317a183956927b3"
@@ -628,12 +688,12 @@
     "fingerprint": "3d275bb7d79017ab33c18b19d61baaec1b7b38442632fca64bf2650ff4a81cd4"
   },
   "/de/opencad/projects/viewer3d": {
-    "lastmod": "2026-12-08T18:19:00Z",
-    "fingerprint": "c91272e2439255d648829f27ea1bab1705f399dfb148eed22b323c0a0751f487"
+    "lastmod": "2026-12-21T02:48:56Z",
+    "fingerprint": "fc50c526b9d4ee8f8cb5da65c9d335e2003d57aa4af0b11d2f770a1c80e307c6"
   },
   "/de/sitemap": {
-    "lastmod": "2026-12-18T11:25:36Z",
-    "fingerprint": "7d51e4441dece241a796a549cfe7a542eb7b3b1b08c51cede3a16ff934fc8498"
+    "lastmod": "2026-12-21T02:48:56Z",
+    "fingerprint": "d73dd8359c074c2d48a50383631b22711ded849774f08dc7ef52df1519c2faa9"
   },
   "/de/contact": {
     "lastmod": "2026-11-20T02:57:04Z",

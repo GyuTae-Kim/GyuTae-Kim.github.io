@@ -59,7 +59,7 @@
     </article>
   </ng-container>
   <ng-template #archive>
-    <header class="page-intro"><p class="eyebrow">{{ '김규태 Sean Kim' | t }}</p><h1>{{ '제조 소프트웨어 개발 노트' | t }}<span class="accent">.</span></h1><p>{{ 'AI·CAD/CAM과 가구 제조 소프트웨어를 개발하며 고민한 것을 적었습니다. 프로젝트마다 맡은 역할과 결과는 글에서 링크한 프로젝트 페이지에 있습니다.' | t }}</p></header>
+    <header class="page-intro"><p class="eyebrow">{{ '김규태 Sean Kim' | t }}</p><h1>{{ '제조 소프트웨어 개발 노트' | t }}<span class="accent">.</span></h1><p>{{ 'AI·CAD/CAM과 가구 제조 소프트웨어를 개발하며 고민한 것을 적었습니다. 프로젝트마다 맡은 역할과 결과는 글에서 링크한 프로젝트 페이지에 있습니다.' | t }}</p><p>{{ '노트는 두 갈래입니다. AI 가공 특징 인식과 가구 제조 데이터 노트는 실제 프로젝트에서 맡은 역할과 검증한 범위를, IFC·SketchUp·STEP·G-code 노트는 OpenCAD 뷰어를 만들며 형식마다 정한 규칙을 다룹니다. OpenCAD 뷰어에 관한 노트는 공개 저장소의 구현과 개발 기록에 근거합니다. 형식마다 무엇을 그대로 보이고 무엇을 계산하는지, 실제 파일과 시험으로 무엇을 확인했고 아직 무엇을 하지 않는지를 함께 적었습니다. 글 끝의 공개 구현 링크에서 같은 내용을 코드로 확인할 수 있습니다.' | t }}</p></header>
     <nav class="article-contents" [attr.aria-label]="'주제로 찾아보기' | t">
       <strong>{{ '주제로 찾아보기' | t }}</strong>
       <ul>
@@ -68,6 +68,9 @@
         <li><a [routerLink]="'/notes/furniture-manufacturing-data' | localLink" fragment="bill-of-materials">{{ 'SketchUp 부품표(BOM)' | t }}</a></li>
         <li><a [routerLink]="'/notes/furniture-manufacturing-data' | localLink" fragment="production">{{ 'CNC 판재 회전·뒤집기' | t }}</a></li>
         <li><a [routerLink]="'/notes/ifc-quantities-properties' | localLink" fragment="quantities">{{ 'IFC 수량(Qto)과 속성 세트' | t }}</a></li>
+        <li><a [routerLink]="'/notes/sketchup-skp-parsing' | localLink" fragment="versions">{{ 'SketchUp SKP 파일 구조' | t }}</a></li>
+        <li><a [routerLink]="'/notes/step-brep-tessellation' | localLink" fragment="tessellation">{{ 'STEP 곡면 삼각화와 STL' | t }}</a></li>
+        <li><a [routerLink]="'/notes/nc-gcode-simulation' | localLink" fragment="time-stock">{{ 'G-code 가공 시간과 소재 깎기' | t }}</a></li>
       </ul>
     </nav>
     <div class="note-list"><article *ngFor="let note of notes"><p class="eyebrow">{{ (note.category) | t }}</p><h2><a [routerLink]="(note.path) | localLink">{{ (note.title) | t }}</a></h2><p>{{ (note.description) | t }}</p><a class="text-link" [routerLink]="(note.path) | localLink">{{ '글 읽기' | t }}<app-icon name="arrow-right"></app-icon></a></article></div>
